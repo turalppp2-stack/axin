@@ -11,6 +11,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  models: read   # başlıqları yenidən yazmaq üçün GitHub Models (pulsuz)
 
 concurrency:
   group: xeberler
@@ -33,13 +34,18 @@ jobs:
       - name: Lentləri oxu
         run: python scripts/fetch_news.py
 
+      - name: Başlıqları öz sözlərimizlə yaz
+        run: python scripts/rewrite.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: news.json-u saxla
         # Commit həm köhnə xəbərləri yadda saxlayır, həm də GitHub-un 60 gün sonra
         # cədvəli dayandırmasının qarşısını alır.
         run: |
           git config user.name  "axin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/news.json
+          git add site/data/news.json scripts/rewrites.json
           git diff --cached --quiet || git commit -m "Xəbərlər yeniləndi" && git push
 
       # Pages hələ yandırılmayıbsa iş xəta verməsin (hər 15 dəq xəta məktubu gəlməsin)

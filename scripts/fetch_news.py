@@ -295,6 +295,9 @@ def main(argv):
     by_url = {}
     for it in old:  # köhnələr (also siyahısı sıfırlanır, yenidən hesablanır)
         it = {k: v for k, v in it.items() if k != "also"}
+        if "src_title" in it:  # rewrite.py-nin yazdığı başlıq yox, orijinal götürülür
+            it["title"] = it.pop("src_title")
+            it["summary"] = it.pop("src_summary", "")
         by_url[it["url"]] = it
     for it in fresh:
         by_url[it["url"]] = it
