@@ -8,12 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -sS -i https://models.github.ai/catalog/models | head -c 600; echo; echo ----
-          curl -sS -i -X POST https://models.github.ai/inference/chat/completions \
-            -H "Authorization: Bearer $T" -H "Content-Type: application/json" -H "Accept: application/vnd.github+json" \
-            -d '{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Say hi"}]}' | head -c 900; echo; echo ----
-          curl -sS -i -X POST https://models.github.ai/inference/chat/completions \
-            -H "Authorization: Bearer $T" -H "Content-Type: application/json" \
-            -d '{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"Say hi"}]}' | head -c 900
-        env:
-          T: ${{ secrets.GITHUB_TOKEN }}
+          curl -sS -i https://generativelanguage.googleapis.com/v1beta/models | head -c 500; echo; echo ----
+          curl -sS -i -X POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions -H "Authorization: Bearer x" -H "Content-Type: application/json" -d '{"model":"gemini-2.5-flash","messages":[{"role":"user","content":"hi"}]}' | head -c 500; echo; echo ----
+          curl -sS -i https://api.anthropic.com/v1/models | head -c 400; echo; echo ----
+          curl -sS -i https://api.groq.com/openai/v1/models | head -c 300
