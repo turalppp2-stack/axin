@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Axın · xəbərlər</title>
+<meta name="claude:search" content="Axın is a mobile news reader that shows one news story per screen and moves to the next with a vertical swipe, like a short-video feed. Stories come automatically from Azerbaijani news sites' RSS feeds, with headline, short snippet, photo, source and a link to the original article. Readers filter by section, save stories and share them. Dark, full-screen cards with bold headlines.">
+<meta name="description" content="Azərbaycan və dünya xəbərləri, bir sürüşdürmə ilə. Hər ekranda bir xəbər.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0f14;--panel:#141a22;--ink:#f4f6f8;--soft:#b9c2cc;--mute:#7f8a96;--line:rgba(255,255,255,.12);
+--blue:#00b5e2;--red:#ef3340;--green:#3fae49;--gold:#f2b632;--violet:#8b7cff;--pink:#ff6fa5;
+--top:env(safe-area-inset-top,0px);--bot:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:8px}
+#app{position:relative;height:100dvh;max-width:520px;margin:0 auto;overflow:hidden;background:#000}
+@media(min-width:700px){body{background:radial-gradient(1200px 700px at 50% 0,#16202c,#07090c)}#app{border-inline:1px solid var(--line);box-shadow:0 0 80px rgba(0,0,0,.6)}}
+
+/* üst panel */
+header{position:absolute;inset:0 0 auto;z-index:20;padding:calc(var(--top) + 10px) 0 18px;background:linear-gradient(#000c,#0000);pointer-events:none}
+.bar{display:flex;align-items:center;gap:10px;padding:0 14px;pointer-events:auto}
+.logo{display:flex;align-items:center;gap:8px;font:800 22px/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+.logo svg{width:26px;height:26px}
+.live{margin-left:auto;font-size:12px;color:var(--soft);display:flex;align-items:center;gap:6px}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px #3fae4933}
+.ib{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:#ffffff14}
+.ib svg{width:20px;height:20px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 14px 2px;scrollbar-width:none;pointer-events:auto}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--soft);background:#ffffff12;border:1px solid transparent;min-height:36px}
+.chip[aria-pressed=true]{color:#05080b;background:var(--ink)}
+
+/* lent */
+#feed{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
+#feed::-webkit-scrollbar{display:none}
+.card{position:relative;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;isolation:isolate;--c:var(--blue)}
+.bg{position:absolute;inset:-40px;z-index:-2;background:var(--g);filter:saturate(1.2)}
+.bg img{width:100%;height:100%;object-fit:cover;filter:blur(30px) brightness(.45);transform:scale(1.15)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0000 30%,#000d 72%,#000 100%)}
+.in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--top) + 110px) 76px calc(var(--bot) + 26px) 18px}
+.pic{margin:0 0 18px -4px;border-radius:18px;overflow:hidden;aspect-ratio:16/10;background:#ffffff10;box-shadow:0 18px 50px #0009;flex:none;width:calc(100% + 62px);max-height:42dvh}
+.pic img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .4s}
+.pic img.ok{opacity:1}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13px;color:var(--soft);margin-bottom:10px}
+.cat{padding:3px 10px;border-radius:999px;background:var(--c);color:#05080b;font-weight:700;font-size:12px}
+.src{font-weight:600;color:var(--ink)}
+h2{font:800 clamp(23px,6.4vw,30px)/1.12 "Inter Tight",Inter,sans-serif;letter-spacing:-.015em;margin:0 0 10px;text-wrap:balance}
+.big .mark{display:block}
+.big h2{font-size:clamp(30px,9vw,42px);line-height:1.05}
+.big .in{justify-content:center}
+.sum{margin:0 0 14px;color:#dfe5ea;font-size:16px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.also{font-size:13px;color:var(--mute);margin:-6px 0 14px}
+.also a{color:var(--soft)}
+.read{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:14px;background:var(--ink);color:#05080b;font-weight:700;text-decoration:none;align-self:flex-start}
+.read svg{width:18px;height:18px}
+.mark{display:none;position:absolute;left:18px;right:76px;top:calc(var(--top) + 120px);font:800 15px/1 "Inter Tight",sans-serif;color:var(--c);opacity:.9}
+.mark b{display:block;font-size:clamp(64px,22vw,110px);line-height:.9;color:#ffffff10;margin-top:12px;letter-spacing:-.04em}
+
+/* sağ panel */
+.rail{position:absolute;right:10px;bottom:calc(var(--bot) + 30px);display:flex;flex-direction:column;gap:18px;align-items:center;z-index:2}
+.rb{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--soft);min-width:52px}
+.rb span{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#ffffff1c;backdrop-filter:blur(8px)}
+.rb svg{width:24px;height:24px}
+.rb[aria-pressed=true] span{background:var(--gold);color:#05080b}
+.pos{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+
+/* boş / son kart */
+.endc .in{justify-content:center;align-items:flex-start;padding-right:18px}
+.endc p{color:var(--soft);max-width:34ch}
+.ghost{min-height:48px;padding:0 20px;border-radius:14px;border:1px solid var(--line);font-weight:600;margin-top:8px}
+
+/* bildirişlər */
+.pill{position:absolute;left:50%;top:calc(var(--top) + 108px);transform:translate(-50%,-20px);opacity:0;z-index:25;padding:10px 16px;border-radius:999px;background:var(--blue);color:#05080b;font-weight:700;font-size:14px;box-shadow:0 10px 30px #0008;transition:.25s;pointer-events:none;display:flex;gap:6px;align-items:center}
+.pill.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast{position:absolute;left:50%;bottom:calc(var(--bot) + 110px);transform:translateX(-50%);z-index:25;background:#fff;color:#05080b;padding:9px 14px;border-radius:12px;font-size:14px;font-weight:600;opacity:0;transition:.2s;pointer-events:none}
+.toast.on{opacity:1}
+.hint{position:absolute;inset:auto 0 calc(var(--bot) + 120px);z-index:24;display:flex;flex-direction:column;align-items:center;gap:6px;color:#fff;font-weight:600;font-size:15px;pointer-events:none;transition:opacity .4s;text-shadow:0 2px 10px #000}
+.hint svg{width:34px;height:34px;animation:up 1.4s ease-in-out infinite}
+@keyframes up{0%,100%{transform:translateY(8px);opacity:.5}50%{transform:translateY(-8px);opacity:1}}
+.heart{position:absolute;z-index:30;width:96px;height:96px;margin:-48px 0 0 -48px;color:var(--gold);pointer-events:none;animation:pop .8s ease-out forwards}
+@keyframes pop{0%{transform:scale(.3);opacity:0}25%{transform:scale(1.15);opacity:1}100%{transform:scale(1) translateY(-40px);opacity:0}}
+
+/* məlumat paneli */
+.sheet{position:absolute;inset:0;z-index:40;background:#000a;display:none;align-items:flex-end}
+.sheet.on{display:flex}
+.sheet>div{width:100%;max-height:85%;overflow:auto;background:var(--panel);border-radius:22px 22px 0 0;padding:22px 20px calc(var(--bot) + 24px)}
+.sheet h3{font:800 24px/1.1 "Inter Tight",sans-serif;margin:0 0 6px}
+.sheet p{color:var(--soft);margin:8px 0}
+.sheet ul{list-style:none;padding:0;margin:12px 0}
+.sheet li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sok{color:var(--green)}.sbad{color:var(--red)}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#feed{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="bar">
+      <div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#00b5e2"/><path d="M8 20c3-6 6-6 8 0s5 6 8 0" fill="none" stroke="#05080b" stroke-width="3.2" stroke-linecap="round"/><circle cx="16" cy="9.5" r="2.6" fill="#ef3340"/></svg>Axın</div>
+      <div class="live" id="live"><i></i><span>yüklənir…</span></div>
+      <button class="ib" id="info" aria-label="Sayt haqqında"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+    </div>
+    <nav class="chips" id="chips" aria-label="Bölmələr"></nav>
+  </header>
+  <main id="feed" tabindex="-1" aria-live="polite"><div class="loading">Xəbərlər yüklənir…</div></main>
+  <button class="pill" id="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span></span></button>
+  <div class="toast" id="toast"></div>
+  <div class="hint" id="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Növbəti xəbər üçün yuxarı sürüşdür</div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh"><div>
+    <h3 id="sh">Axın haqqında</h3>
+    <p>Azərbaycan və dünya xəbərləri, hər ekranda bir xəbər. Xəbərlər Azərbaycan xəbər saytlarının açıq RSS lentlərindən avtomatik götürülür və təxminən hər 15 dəqiqədən bir yenilənir.</p>
+    <p>Burada yalnız başlıq, saytın öz qısa təsviri və şəkli göstərilir. Tam xəbəri oxumaq üçün “Tam xəbəri oxu” düyməsi sizi xəbərin öz saytına aparır. Bütün hüquqlar mənbə saytlara məxsusdur.</p>
+    <p id="upd"></p>
+    <ul id="srcs"></ul>
+    <p style="font-size:13px;color:var(--mute)">İki dəfə toxunmaq xəbəri saxlayır. Klaviatura: ↑ ↓ keçid, S saxla, Enter oxu.</p>
+    <button class="ghost" id="close">Bağla</button>
+  </div></div>
+</div>
+<script>
+{
+const CATS=[
+ {id:'hamisi',name:'Hamısı',c:'#f4f6f8'},
+ {id:'azerbaycan',name:'Azərbaycan',c:'#00b5e2'},
+ {id:'dunya',name:'Dünya',c:'#8b7cff'},
+ {id:'iqtisadiyyat',name:'İqtisadiyyat',c:'#3fae49'},
+ {id:'idman',name:'İdman',c:'#f2b632'},
+ {id:'texno',name:'Elm və texno',c:'#4dd6c1'},
+ {id:'heyat',name:'Həyat',c:'#ff6fa5'},
+ {id:'saved',name:'Saxlanılanlar',c:'#f2b632'}
+];
+const CAT=Object.fromEntries(CATS.map(c=>[c.id,c]));
+const GRAD={azerbaycan:['#0a4d6b','#0b1d2b'],dunya:['#3b2f86','#120f2b'],iqtisadiyyat:['#1d5b2a','#0b1a10'],idman:['#7a5207','#1f1503'],texno:['#0f5c54','#071a18'],heyat:['#7a2347','#1f0a13']};
+const $=s=>document.querySelector(s);
+const feed=$('#feed'),chips=$('#chips');
+const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let data={items:[]},cur=location.hash.slice(1)||'hamisi',saved=ls.get('axin_saved',[]),list=[],lastUpdated='';
+if(!CAT[cur])cur='hamisi';
+
+const ICON={
+ save:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/></svg>',
+ saveo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/></svg>',
+ share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 15V3M7 8l5-5 5 5"/></svg>',
+ ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>',
+ up:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>'
+};
+
+function ago(iso){
+ const s=(Date.now()-new Date(iso).getTime())/1000;
+ if(s<90)return 'indicə';
+ if(s<3600)return Math.round(s/60)+' dəq əvvəl';
+ if(s<86400)return Math.round(s/3600)+' saat əvvəl';
+ if(s<172800)return 'dünən';
+ return Math.round(s/86400)+' gün əvvəl';
+}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)}
+
+function renderChips(){
+ chips.innerHTML=CATS.map(c=>`<button class="chip" data-c="${c.id}" aria-pressed="${c.id===cur}">${esc(c.name)}${c.id==='saved'&&saved.length?' · '+saved.length:''}</button>`).join('');
+}
+function pick(){
+ if(cur==='saved')return saved;
+ return cur==='hamisi'?data.items:data.items.filter(i=>i.cat===cur);
+}
+function card(it,i,n){
+ const c=CAT[it.cat]||CAT.azerbaycan,g=GRAD[it.cat]||GRAD.azerbaycan,img=safeUrl(it.image),url=safeUrl(it.url);
+ const isS=saved.some(s=>s.id===it.id);
+ const also=(it.also||[]).filter(a=>safeUrl(a.url));
+ return `<article class="card${img?'':' big'}" data-i="${i}" style="--c:${c.c};--g:linear-gradient(160deg,${g[0]},${g[1]})">
+  <div class="bg">${img?`<img alt="" data-src="${esc(img)}" referrerpolicy="no-referrer">`:''}</div>
+  <div class="mark">${esc(it.source)}<b>${esc(c.name)}</b></div>
+  <div class="in">
+   ${img?`<figure class="pic"><img alt="" data-src="${esc(img)}" referrerpolicy="no-referrer"></figure>`:''}
+   <div class="meta"><span class="cat">${esc(c.name)}</span><span class="src">${esc(it.source)}</span><span>· ${esc(ago(it.time))}</span></div>
+   <h2>${esc(it.title)}</h2>
+   ${it.summary?`<p class="sum">${esc(it.summary)}</p>`:''}
+   ${also.length?`<div class="also">Bunu həmçinin yazıb: ${also.map(a=>`<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.source)}</a>`).join(', ')}</div>`:''}
+   ${url?`<a class="read" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Tam xəbəri oxu ${ICON.ext}</a>`:''}
+  </div>
+  <div class="rail">
+   <button class="rb" data-a="save" aria-pressed="${isS}" aria-label="Saxla"><span>${isS?ICON.save:ICON.saveo}</span>${isS?'Saxlanıb':'Saxla'}</button>
+   <button class="rb" data-a="share" aria-label="Paylaş"><span>${ICON.share}</span>Paylaş</button>
+   <div class="pos">${i+1}/${n}</div>
+  </div>
+ </article>`;
+}
+function endCard(n){
+ const msg=cur==='saved'
+  ?(n?'Saxladığın xəbərlər bu qədər.':'Hələ heç nə saxlamamısan. Xəbərə iki dəfə toxun və ya “Saxla” düyməsini bas.')
+  :'Bu bölmədə hələlik hamısı bu qədər. Yeni xəbərlər təxminən hər 15 dəqiqədən bir gəlir.';
+ return `<article class="card endc" style="--g:linear-gradient(160deg,#16202c,#05080b)"><div class="bg"></div><div class="in">
+  <h2>${n?'Hamısını gördün':'Burada boşdur'}</h2><p>${esc(msg)}</p>
+  ${n?`<button class="ghost" data-a="top">Başa qayıt</button>`:`<button class="ghost" data-a="home">Bütün xəbərlərə bax</button>`}
+ </div></article>`;
+}
+let io;
+function render(keep){
+ list=pick();
+ const y=keep?feed.scrollTop:0;
+ feed.innerHTML=list.map((it,i)=>card(it,i,list.length)).join('')+endCard(list.length);
+ feed.scrollTop=y;
+ io&&io.disconnect();
+ io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;for(const im of e.target.querySelectorAll('img[data-src]')){im.onload=()=>im.classList.add('ok');im.onerror=()=>{const c=im.closest('.card'),inPic=!!im.closest('.pic');im.remove();if(c&&inPic){c.querySelector('.pic')?.remove();c.classList.add('big')}};im.src=im.dataset.src;im.removeAttribute('data-src')}io.unobserve(e.target)}},{root:feed,rootMargin:'200% 0px'});
+ feed.querySelectorAll('.card').forEach(c=>io.observe(c));
+}
+function setCat(id){
+ cur=id;renderChips();render(false);
+ try{history.replaceState(null,'',id==='hamisi'?location.pathname+location.search:'#'+id)}catch(e){}
+ chips.querySelector('[aria-pressed=true]')?.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+}
+function toggleSave(i,btn){
+ const it=list[i];if(!it)return;
+ const has=saved.some(s=>s.id===it.id);
+ saved=has?saved.filter(s=>s.id!==it.id):[it,...saved].slice(0,200);
+ ls.set('axin_saved',saved);
+ if(btn){btn.setAttribute('aria-pressed',!has);btn.innerHTML=`<span>${!has?ICON.save:ICON.saveo}</span>${!has?'Saxlanıb':'Saxla'}`}
+ toast(has?'Saxlanılanlardan çıxarıldı':'Saxlanıldı');renderChips();
+ return !has;
+}
+async function share(i){
+ const it=list[i];if(!it)return;
+ const url=safeUrl(it.url);
+ try{if(navigator.share){await navigator.share({title:it.title,url});return}}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(it.title+' '+url);toast('Link kopyalandı')}catch(e){toast('Paylaşmaq alınmadı')}
+}
+function curIndex(){return Math.round(feed.scrollTop/feed.clientHeight)}
+function go(d){const i=Math.max(0,curIndex()+d);feed.children[i]?.scrollIntoView({behavior:'smooth'})}
+
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)setCat(b.dataset.c)});
+feed.addEventListener('click',e=>{
+ const b=e.target.closest('[data-a]');if(!b)return;
+ const a=b.dataset.a,i=+b.closest('.card').dataset.i;
+ if(a==='save')toggleSave(i,b);
+ else if(a==='share')share(i);
+ else if(a==='top')feed.scrollTo({top:0,behavior:'smooth'});
+ else if(a==='home')setCat('hamisi');
+});
+let lastTap=0;
+feed.addEventListener('pointerup',e=>{
+ if(e.target.closest('a,button'))return;
+ const now=Date.now();
+ if(now-lastTap<320){
+  const c=e.target.closest('.card[data-i]');if(!c)return;
+  const btn=c.querySelector('[data-a=save]');
+  if(btn.getAttribute('aria-pressed')!=='true')toggleSave(+c.dataset.i,btn);
+  const r=$('#app').getBoundingClientRect(),h=document.createElement('div');
+  h.className='heart';h.innerHTML=ICON.save;h.style.left=(e.clientX-r.left)+'px';h.style.top=(e.clientY-r.top)+'px';
+  $('#app').appendChild(h);setTimeout(()=>h.remove(),800);lastTap=0;
+ }else lastTap=now;
+});
+let hinted=ls.get('axin_hint',false);
+if(hinted)$('#hint').remove();
+feed.addEventListener('scroll',()=>{if(!hinted&&feed.scrollTop>40){hinted=true;ls.set('axin_hint',true);const h=$('#hint');if(h){h.style.opacity=0;setTimeout(()=>h.remove(),400)}}},{passive:true});
+document.addEventListener('keydown',e=>{
+ if($('#sheet').classList.contains('on')){if(e.key==='Escape')closeSheet();return}
+ if(['ArrowDown','j','PageDown',' '].includes(e.key)){e.preventDefault();go(1)}
+ else if(['ArrowUp','k','PageUp'].includes(e.key)){e.preventDefault();go(-1)}
+ else if(e.key==='s'||e.key==='S'){const i=curIndex();const b=feed.children[i]?.querySelector('[data-a=save]');if(b)toggleSave(i,b)}
+ else if(e.key==='Enter'){const a=feed.children[curIndex()]?.querySelector('.read');if(a)a.click()}
+});
+function openSheet(){
+ $('#upd').textContent=data.updated?'Son yeniləmə: '+ago(data.updated)+'. Hazırda '+data.items.length+' xəbər.':'';
+ $('#srcs').innerHTML=(data.sources||[]).map(s=>`<li><span>${esc(s.source)}</span><span class="${s.ok?'sok':'sbad'}">${s.ok?esc(s.count)+' xəbər':'cavab vermədi'}</span></li>`).join('');
+ $('#sheet').classList.add('on');$('#close').focus();
+}
+function closeSheet(){$('#sheet').classList.remove('on')}
+$('#info').addEventListener('click',openSheet);
+$('#close').addEventListener('click',closeSheet);
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(CAT[h]&&h!==cur)setCat(h)});
+
+function setLive(){$('#live span').textContent=data.updated?ago(data.updated):'oflayn'}
+async function load(first){
+ let d;
+ try{const r=await fetch('data/news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;d=await r.json()}
+ catch(e){if(first){feed.innerHTML='<div class="loading">Xəbərləri yükləmək alınmadı. Bir az sonra yenidən yoxla.</div>'}return}
+ if(first){data=d;lastUpdated=d.updated;renderChips();render(false);setLive();return}
+ if(d.updated===lastUpdated)return;
+ const seen=new Set(data.items.map(i=>i.id)),fresh=d.items.filter(i=>!seen.has(i.id)).length;
+ lastUpdated=d.updated;
+ if(!fresh){data=d;setLive();return}
+ const p=$('#pill');p.querySelector('span').textContent=fresh+' yeni xəbər';p.classList.add('on');
+ p.onclick=()=>{data=d;p.classList.remove('on');render(false);setLive()};
+}
+renderChips();load(true);
+setInterval(()=>load(false),3*60*1000);
+setInterval(setLive,60*1000);
+}
+</script>
+</body>
+</html>

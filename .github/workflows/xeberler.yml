@@ -1,0 +1,52 @@
+name: Xəbərləri yenilə
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # təxminən hər 15 dəqiqədən bir (GitHub bəzən bir neçə dəqiqə gecikdirir)
+  workflow_dispatch:          # Actions səhifəsindən əllə işə salmaq üçün
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: xeberler
+  cancel-in-progress: false
+
+jobs:
+  yenile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Lentləri oxu
+        run: python scripts/fetch_news.py
+
+      - name: news.json-u saxla
+        # Commit həm köhnə xəbərləri yadda saxlayır, həm də GitHub-un 60 gün sonra
+        # cədvəli dayandırmasının qarşısını alır.
+        run: |
+          git config user.name  "axin-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/news.json
+          git diff --cached --quiet || git commit -m "Xəbərlər yeniləndi" && git push
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
