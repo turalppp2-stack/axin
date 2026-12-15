@@ -30,6 +30,7 @@ NEWS = ROOT / "site" / "data" / "news.json"
 CACHE = ROOT / "scripts" / "rewrites.json"
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 MODELS = []  # main() doldurur: AXIN_MODEL, sonra açarın gördüyü flash modelləri
+BUDGET = 300  # saniyə; iş GitHub-un vaxt limitinə düşməsin
 PAUSE = 7  # saniyə; pulsuz plan dəqiqədə ~10 sorğu buraxır
 BATCH = 15
 MAX_CALLS = int(os.environ.get("AXIN_MAX_CALLS", "10"))
@@ -133,7 +134,7 @@ def _call(model, batch, token):
         endpoint, data=json.dumps(payload).encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                  "Accept": "application/json", "User-Agent": "axin-news-rewriter/1.0"})
-    with OPENER.open(req, timeout=120) as r:
+    with OPENER.open(req, timeout=60) as r:
         raw = r.read().decode("utf-8", "replace")
         info = f"{r.status} {r.headers.get('Content-Type')} {r.headers.get('Server')} {r.geturl()}"
     try:
@@ -172,7 +173,11 @@ def main():
         for m in [os.environ.get("AXIN_MODEL")] + found + ["gemini-flash-latest", "gemini-flash-lite-latest"]:
             if m and m not in MODELS:
                 MODELS.append(m)
+        started = time.time()
         for n in range(0, len(todo), BATCH):
+            if time.time() - started > BUDGET:
+                log("Vaxt limiti doldu; qalanları növbəti dəfə.")
+                break
             if calls >= MAX_CALLS:
                 log("Bu dəfəlik limit doldu; qalanları növbəti dəfə.")
                 break
