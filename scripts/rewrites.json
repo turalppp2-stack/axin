@@ -43,10 +43,6 @@
 "t": "Ötən sutkada 34 cinayət faktının üstü açılıb",
 "s": ""
 },
-"1d311149429fd7cc": {
-"t": "Bərbərxana və salonların nağdsız dövriyyəsinə vergi güzəşti tətbiq ediləcək",
-"s": "Bərbərxana, gözəllik salonu və kosmetoloji mərkəzlərdə POS-terminalla nağdsız ödənişlərin 50 faizi 2027-ci il yanvarın 1-dən başlayaraq 3 il müddətində vergidən azad ediləcək."
-},
 "a96868fe4d11e20f": {
 "t": "DSMF-nin gələn il üzrə büdcəsi parlamentdə üçüncü oxunuşda təsdiqlənib",
 "s": ""
@@ -161,10 +157,6 @@
 },
 "22a8d33d51d15684": {
 "t": "Aqrar sahədə 100%-lik vergi azadlığı ləğv edilir, 5 illik 90%-lik güzəşt tətbiq olunacaq",
-"s": ""
-},
-"74728fd9769fdfe4": {
-"t": "Çipsin hər kiloqramı üçün 1 manat aksiz vergisi müəyyən olunur",
 "s": ""
 },
 "5a6351c67cfbddad": {
@@ -331,14 +323,6 @@
 "t": "İkinci əl avtomobil satışında yeni qayda təklif olunub",
 "s": "Parlamentin iclasında istismar müddəti 5 ildən çox olmayan işlənmiş avtomobillərin satışında ƏDV-nin yalnız ticarət əlavəsindən hesablanması təklifi bəyənilib."
 },
-"db61666ad048da19": {
-"t": "Ağsuda baş verən qəzada yaralanan 4 nəfər Bakıya aparıldı",
-"s": "Ağsuda mikroavtobusun aşması nəticəsində yaralanan 13 nəfər müalicədən sonra evə buraxılıb."
-},
-"755d587aa4ecd702": {
-"t": "Baş nazir Zəngəzur dəhlizinin yaxın gələcəkdə açılmasının vacibliyini vurğulayıb",
-"s": "Milli Məclisdə 2027-ci il dövlət büdcəsi haqqında qanun layihəsi və büdcə zərfinə daxil olan sənədlər aktiv şəkildə müzakirə olunub."
-},
 "58bcd0ce646063ea": {
 "t": "Tramp Hindistanın Baş naziri ilə bağlı zarafat edib",
 "s": "ABŞ Prezidenti Donald Tramp G20 sammitində zarafatla bildirib ki, prezidentlik müddəti bitdikdən sonra Hindistanın baş naziri postuna namizəd olacaq."
@@ -374,5 +358,50 @@
 "df129ca23af9ed2a": {
 "t": "Masallıda motosikletin vurduğu 65 yaşlı kişi həyatını itirib",
 "s": ""
+},
+"6ae3ef39cbc89227": {
+"v": 2,
+"t": "Əmək Məcəlləsinə edilən dəyişikliklər son oxunuşda qəbul olunub",
+"s": "Milli Məclisin plenar iclasında Əmək Məcəlləsinə təklif olunan dəyişikliklər layihəsi sonuncu oxunuşda təsdiqlənib.",
+"b": [
+"Parlamentin plenar iclasında qəbul edilən dəyişikliklərdən biri məzuniyyət günlərindən istifadə və buna görə kompensasiyaların verilməsi qaydaları ilə bağlıdır.",
+"Qanun layihəsi ölkə Prezidenti tərəfindən imzalandıqdan sonra rəsmi şəkildə qüvvəyə minəcək."
+]
+},
+"eeed9a6c21756836": {
+"v": 2,
+"t": "Yaşar Əliyev qardaşı Ramiz Rövşənin az bilinən cəhətlərindən danışıb",
+"s": "Xalq şairi Ramiz Rövşənin 80 illik yubileyi münasibətilə qardaşı, Əməkdar mədəniyyət işçisi Yaşar Əliyev onun həyatı və yaradıcılığı barədə fikirlərini bölüşüb.",
+"b": [
+"80 illik yubileyi tamam olan Xalq şairi Ramiz Rövşən dövlət başçısının sərəncamı ilə \"Şöhrət\" ordeninə layiq görülüb. Şairin qardaşı Yaşar Əliyev bildirib ki, Ramiz Rövşən yalnız poeziya ilə məhdudlaşmayıb, eyni zamanda nəsr, dramaturgiya və kinodramaturgiya sahələrində də əsərlər yaradıb, pyeslər qələmə alıb.",
+"Yaşar Əliyevin sözlərinə görə, Ramiz Rövşənin az adam tərəfindən bilinən ən böyük bacarıqlarından biri gənclik illərində hekayələrinə illüstrasiyalar çəkməsi və güclü rəssamlıq istedadının olmasıdır. O, həmçinin qardaşının müəllimlik keyfiyyətini və biliklərini insanlarla bölüşmək həvəsini xüsusi vurğulayıb.",
+"Aralarındakı 16 yaş fərqə toxunan Y.Əliyev Ramiz Rövşənin ona həm böyük qardaş, həm də ata əvəzi olduğunu qeyd edib. O əlavə edib ki, şeirlərindəki kədərə baxmayaraq, Ramiz Rövşən real həyatda həmişə nikbinliyi və daxili ümid işığını qoruyan bir insandır."
+]
+},
+"fb73b7c2dd46bf0b": {
+"v": 2,
+"t": "Baş nazir: ABŞ ilə strateji tərəfdaşlıq iqtisadi potensialımızı artırır",
+"s": "Baş nazir Əli Əsədov Milli Məclisdə çıxış edərək ABŞ ilə əlaqələrin Azərbaycanın iqtisadi inkişafına verdiyi töhfələrdən danışıb.",
+"b": [
+"Milli Məclisin plenar iclasında çıxış edən Baş nazir Əli Əsədov qeyd edib ki, ABŞ ilə qurulan strateji tərəfdaşlıq ölkənin iqtisadi potensialının güclənməsində mühüm rol oynayır. Bildirilib ki, Prezident İlham Əliyevin həyata keçirdiyi ardıcıl siyasət və diplomatik fəaliyyət gələcək iqtisadi yüksəliş üçün möhkəm zəmin yaradır.",
+"Hökumət başçısı dekabrın 1-də dövlət başçısının ABŞ-yə rəsmi səfərini xatırladaraq iki ölkə arasında Hərtərəfli Strateji Tərəfdaşlıq haqqında Xartiyanın, eləcə də strateji materiallar, texnologiyalar və enerji sahələrində sənədlərin imzalandığını vurğulayıb.",
+"Əli Əsədov əlavə edib ki, 907-ci düzəlişin aradan qaldırılması iqtisadi əlaqələrin genişlənməsinə və investisiya aktivliyinə ciddi təkan verir. Hazırda Prezident İlham Əliyevin Donald Trampın dəvəti ilə G20 sammitində iştirakı və əsas sahələrdə əldə olunan yeni razılaşmalar gələcək inkişaf üçün əhəmiyyətli imkanlar formalaşdırır."
+]
+},
+"86a4c46e152e89c5": {
+"v": 2,
+"t": "Vüqar Bayramov: Mayamidə imzalanan sazişlər minlərlə yeni iş yeri açacaq",
+"s": "Deputat Vüqar Bayramov Mayamidə Azərbaycanla ABŞ arasında əldə olunan 20 milyard dollardan çox dəyərindəki razılaşmaların ölkədə minlərlə yeni iş yerinin açılmasına səbəb olacağını bildirib.",
+"b": [
+"Parlamentin iclasında çıxış edən deputat Vüqar Bayramov bildirib ki, Azərbaycan Prezidentinin iştirakı ilə Mayamidə imzalanmış müqavilə və kommersiya sazişlərinin ümumi məbləği 20 milyard ABŞ dollarından çoxdur. Bu razılaşmalar ölkə iqtisadiyyatında minlərlə yeni iş yerinin yaradılmasına və kapital bazarlarının inkişafına şərait yaradacaq.",
+"Deputat həmçinin Bakı Fond Birjasındakı göstəricilərə diqqət çəkib. Qeyd olunub ki, ötən il maliyyə alətləri üzrə dövriyyə 10,3% və ya 7,33 milyard manat azalaraq 63,8 milyard manat təşkil edib. Ən böyük eniş isə birja dövriyyəsinin 79,3%-ni (50 milyard 633,10 milyon manat) təşkil edən REPO bazarında baş verib və 16,9% təşkil edib.",
+"Vüqar Bayramov vurğulayıb ki, növbəti illərdə ölkənin kapital bazarına böyük həcmdə sərmayələrin yatırılması gözlənilir və bu tendensiya qanunvericiliyin yeni tələblərə uyğun şəkildə təkmilləşdirilməsini zəruri edir."
+]
+},
+"bf4724a98167f8bf": {
+"v": 2,
+"t": "Azər Əmiraslanov: Siyasi kapitalı iqtisadi kapitala çevirmək başlıca vəzifədir",
+"s": "Komitə sədri Azər Əmiraslanov ölkənin əsas məqsədinin qazanılmış siyasi nüfuzu iqtisadi üstünlüyə çevirmək olduğunu vurğulayıb.",
+"b": []
 }
 }
