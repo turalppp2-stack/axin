@@ -96,6 +96,20 @@ h2{font:800 clamp(23px,6.4vw,30px)/1.12 "Inter Tight",Inter,sans-serif;letter-sp
 .sheet ul{list-style:none;padding:0;margin:12px 0}
 .sheet li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
 .sok{color:var(--green)}.sbad{color:var(--red)}
+.cred{position:absolute;right:8px;bottom:8px;font-size:11px;color:#fff;background:#0009;padding:2px 8px;border-radius:999px}
+.pic{position:relative}
+.art{position:absolute;inset:0;z-index:45;background:var(--bg);overflow-y:auto;display:none;overscroll-behavior:contain}
+.art.on{display:block}
+.art .top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:calc(var(--top) + 10px) 14px 10px;background:linear-gradient(var(--bg) 70%,#0b0f1400)}
+.art .top b{font:800 18px/1 "Inter Tight",sans-serif;flex:1}
+.art .wrap{padding:0 20px calc(var(--bot) + 40px)}
+.art figure{margin:6px 0 16px;border-radius:16px;overflow:hidden;position:relative;aspect-ratio:16/10;background:#ffffff10}
+.art figure img{width:100%;height:100%;object-fit:cover;display:block}
+.art h1{font:800 clamp(24px,7vw,32px)/1.12 "Inter Tight",Inter,sans-serif;letter-spacing:-.015em;margin:8px 0 12px;text-wrap:balance}
+.art .lead{font-size:18px;font-weight:600;color:#e8edf1;margin:0 0 14px}
+.art .body p{font-size:17px;line-height:1.65;color:#d5dce2;margin:0 0 14px}
+.art .credit{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.art .credit b{color:var(--soft)}
 .loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--soft)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#feed{scroll-behavior:auto}}
 </style>
@@ -114,13 +128,17 @@ h2{font:800 clamp(23px,6.4vw,30px)/1.12 "Inter Tight",Inter,sans-serif;letter-sp
   <button class="pill" id="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span></span></button>
   <div class="toast" id="toast"></div>
   <div class="hint" id="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Növbəti xəbər üçün yuxarı sürüşdür</div>
+  <div class="art" id="art" role="dialog" aria-modal="true" aria-label="Xəbər">
+    <div class="top"><button class="ib" id="artx" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><b>Axın</b><button class="ib" id="arts" aria-label="Paylaş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 15V3M7 8l5-5 5 5"/></svg></button></div>
+    <div class="wrap" id="artc"></div>
+  </div>
   <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh"><div>
     <h3 id="sh">Axın haqqında</h3>
     <p>Azərbaycan və dünya xəbərləri, hər ekranda bir xəbər. Xəbərlər Azərbaycan xəbər saytlarının açıq RSS lentlərindən avtomatik götürülür və təxminən hər 15 dəqiqədən bir yenilənir.</p>
-    <p>Başlıqlar və qısa mətnlər mənbə saytların xəbərləri əsasında öz sözlərimizlə yazılır. Hər kartda xəbəri ilk verən sayt göstərilir, “Tam xəbəri oxu” düyməsi sizi onun öz səhifəsinə aparır. Şəkillər və tam mətnlər mənbə saytlara məxsusdur.</p>
+    <p>Xəbərlər Azərbaycan xəbər saytlarının məlumatları əsasında öz sözlərimizlə yazılır. Hər xəbərin sonunda ilk mənbə göstərilir, şəkillər də mənbə saytlara məxsusdur.</p>
     <p id="upd"></p>
     <ul id="srcs"></ul>
-    <p style="font-size:13px;color:var(--mute)">İki dəfə toxunmaq xəbəri saxlayır. Klaviatura: ↑ ↓ keçid, S saxla, Enter oxu.</p>
+    <p style="font-size:13px;color:var(--mute)">İki dəfə toxunmaq xəbəri saxlayır. Klaviatura: ↑ ↓ keçid, S saxla, Enter ətraflı oxu.</p>
     <button class="ghost" id="close">Bağla</button>
   </div></div>
 </div>
@@ -143,7 +161,7 @@ const feed=$('#feed'),chips=$('#chips');
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
 const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let data={items:[]},cur=location.hash.slice(1)||'hamisi',saved=ls.get('axin_saved',[]),list=[],lastUpdated='';
+let data={items:[]},cur=location.hash.startsWith('#x-')?'hamisi':(location.hash.slice(1)||'hamisi'),saved=ls.get('axin_saved',[]),list=[],lastUpdated='';
 if(!CAT[cur])cur='hamisi';
 
 const ICON={
@@ -167,24 +185,28 @@ function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clea
 function renderChips(){
  chips.innerHTML=CATS.map(c=>`<button class="chip" data-c="${c.id}" aria-pressed="${c.id===cur}">${esc(c.name)}${c.id==='saved'&&saved.length?' · '+saved.length:''}</button>`).join('');
 }
+function all(){
+ const rw=data.items.filter(i=>i.rw);
+ return rw.length>=20?rw:data.items; // öz sözlərimizlə yazılanlar kifayət qədərdirsə, yalnız onlar
+}
 function pick(){
  if(cur==='saved')return saved;
- return cur==='hamisi'?data.items:data.items.filter(i=>i.cat===cur);
+ return cur==='hamisi'?all():all().filter(i=>i.cat===cur);
 }
 function card(it,i,n){
- const c=CAT[it.cat]||CAT.azerbaycan,g=GRAD[it.cat]||GRAD.azerbaycan,img=safeUrl(it.image),url=safeUrl(it.url);
+ const c=CAT[it.cat]||CAT.azerbaycan,g=GRAD[it.cat]||GRAD.azerbaycan,img=safeUrl(it.image);
  const isS=saved.some(s=>s.id===it.id);
- const also=(it.also||[]).filter(a=>safeUrl(a.url));
+ const also=[...new Set((it.also||[]).map(a=>a.source).filter(x=>x&&x!==it.source))];
  return `<article class="card${img?'':' big'}" data-i="${i}" style="--c:${c.c};--g:linear-gradient(160deg,${g[0]},${g[1]})">
   <div class="bg">${img?`<img alt="" data-src="${esc(img)}" referrerpolicy="no-referrer">`:''}</div>
   <div class="mark">${esc(it.source)}<b>${esc(c.name)}</b></div>
   <div class="in">
-   ${img?`<figure class="pic"><img alt="" data-src="${esc(img)}" referrerpolicy="no-referrer"></figure>`:''}
+   ${img?`<figure class="pic"><img alt="" data-src="${esc(img)}" referrerpolicy="no-referrer"><figcaption class="cred">Foto: ${esc(it.source)}</figcaption></figure>`:''}
    <div class="meta"><span class="cat">${esc(c.name)}</span><span class="src">${esc(it.source)}</span><span>· ${esc(ago(it.time))}</span></div>
    <h2>${esc(it.title)}</h2>
    ${it.summary?`<p class="sum">${esc(it.summary)}</p>`:''}
-   ${also.length?`<div class="also">Bunu həmçinin yazıb: ${also.map(a=>`<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.source)}</a>`).join(', ')}</div>`:''}
-   ${url?`<a class="read" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Tam xəbəri oxu ${ICON.ext}</a>`:''}
+   ${also.length?`<div class="also">Bunu həmçinin yazıb: ${esc(also.join(', '))}</div>`:''}
+   ${(it.body||[]).length?`<button class="read" data-a="open">Ətraflı oxu ${ICON.ext}</button>`:''}
   </div>
   <div class="rail">
    <button class="rb" data-a="save" aria-pressed="${isS}" aria-label="Saxla"><span>${isS?ICON.save:ICON.saveo}</span>${isS?'Saxlanıb':'Saxla'}</button>
@@ -226,9 +248,10 @@ function toggleSave(i,btn){
  toast(has?'Saxlanılanlardan çıxarıldı':'Saxlanıldı');renderChips();
  return !has;
 }
+const link=it=>location.origin+location.pathname+'#x-'+it.id;
 async function share(i){
  const it=list[i];if(!it)return;
- const url=safeUrl(it.url);
+ const url=link(it);
  try{if(navigator.share){await navigator.share({title:it.title,url});return}}catch(e){if(e.name==='AbortError')return}
  try{await navigator.clipboard.writeText(it.title+' '+url);toast('Link kopyalandı')}catch(e){toast('Paylaşmaq alınmadı')}
 }
@@ -241,6 +264,7 @@ feed.addEventListener('click',e=>{
  const a=b.dataset.a,i=+b.closest('.card').dataset.i;
  if(a==='save')toggleSave(i,b);
  else if(a==='share')share(i);
+ else if(a==='open')openArt(list[i]);
  else if(a==='top')feed.scrollTo({top:0,behavior:'smooth'});
  else if(a==='home')setCat('hamisi');
 });
@@ -261,6 +285,7 @@ let hinted=ls.get('axin_hint',false);
 if(hinted)$('#hint').remove();
 feed.addEventListener('scroll',()=>{if(!hinted&&feed.scrollTop>40){hinted=true;ls.set('axin_hint',true);const h=$('#hint');if(h){h.style.opacity=0;setTimeout(()=>h.remove(),400)}}},{passive:true});
 document.addEventListener('keydown',e=>{
+ if($('#art').classList.contains('on')){if(e.key==='Escape')closeArt();return}
  if($('#sheet').classList.contains('on')){if(e.key==='Escape')closeSheet();return}
  if(['ArrowDown','j','PageDown',' '].includes(e.key)){e.preventDefault();go(1)}
  else if(['ArrowUp','k','PageUp'].includes(e.key)){e.preventDefault();go(-1)}
@@ -273,17 +298,42 @@ function openSheet(){
  $('#sheet').classList.add('on');$('#close').focus();
 }
 function closeSheet(){$('#sheet').classList.remove('on')}
+function openArt(it){
+ if(!it)return;
+ const c=CAT[it.cat]||CAT.azerbaycan,img=safeUrl(it.image);
+ const also=[...new Set((it.also||[]).map(a=>a.source).filter(x=>x&&x!==it.source))];
+ $('#artc').innerHTML=`${img?`<figure><img alt="" src="${esc(img)}" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><figcaption class="cred">Foto: ${esc(it.source)}</figcaption></figure>`:''}
+  <div class="meta"><span class="cat" style="--c:${c.c}">${esc(c.name)}</span><span>${esc(ago(it.time))}</span></div>
+  <h1>${esc(it.title)}</h1>
+  ${it.summary?`<p class="lead">${esc(it.summary)}</p>`:''}
+  <div class="body">${(it.body||[]).map(p=>`<p>${esc(p)}</p>`).join('')}</div>
+  <p class="credit">Mənbə: <b>${esc(it.source)}</b>${also.length?`, həmçinin ${esc(also.join(', '))}`:''}</p>`;
+ const a=$('#art');a.classList.add('on');a.scrollTop=0;a.dataset.id=it.id;$('#artx').focus();
+ try{history.replaceState(null,'','#x-'+it.id)}catch(e){}
+}
+function closeArt(){
+ $('#art').classList.remove('on');
+ try{history.replaceState(null,'',cur==='hamisi'?location.pathname+location.search:'#'+cur)}catch(e){}
+}
+function openFromHash(){
+ const h=location.hash;if(!h.startsWith('#x-'))return false;
+ const id=h.slice(3),it=data.items.find(x=>x.id===id)||saved.find(x=>x.id===id);
+ if(it){openArt(it);return true}
+ return false;
+}
 $('#info').addEventListener('click',openSheet);
 $('#close').addEventListener('click',closeSheet);
 $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
-window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(CAT[h]&&h!==cur)setCat(h)});
+$('#artx').addEventListener('click',closeArt);
+$('#arts').addEventListener('click',()=>{const id=$('#art').dataset.id,it=data.items.find(x=>x.id===id)||saved.find(x=>x.id===id);if(!it)return;const i=list.indexOf(it);if(i>=0)share(i);else{list=[it,...list];share(0)}});
+window.addEventListener('hashchange',()=>{if(openFromHash())return;const h=location.hash.slice(1);if(CAT[h]&&h!==cur)setCat(h)});
 
 function setLive(){$('#live span').textContent=data.updated?ago(data.updated):'oflayn'}
 async function load(first){
  let d;
  try{const r=await fetch('data/news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;d=await r.json()}
  catch(e){if(first){feed.innerHTML='<div class="loading">Xəbərləri yükləmək alınmadı. Bir az sonra yenidən yoxla.</div>'}return}
- if(first){data=d;lastUpdated=d.updated;renderChips();render(false);setLive();return}
+ if(first){data=d;lastUpdated=d.updated;renderChips();render(false);setLive();openFromHash();return}
  if(d.updated===lastUpdated)return;
  const seen=new Set(data.items.map(i=>i.id)),fresh=d.items.filter(i=>!seen.has(i.id)).length;
  lastUpdated=d.updated;

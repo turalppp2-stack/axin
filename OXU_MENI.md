@@ -11,13 +11,13 @@ Hər ekranda bir xəbər. Barmaqla yuxarı sürüşdürürsən, növbəti xəbə
 Oxu.az, APA, Modern.az, Sia.az (15 Dek 2026 yoxlanıb; Report GitHub serverlərini blokladığı üçün söndürülüb). Yeni sayt əlavə etmək üçün siyahıya bir sətir yaz.
 Bir lent xəta versə, qalanları işləməyə davam edir; köhnə xəbərlər 48 saat saxlanılır.
 
-## Başlıqların yenidən yazılması
-`scripts/rewrite.py` hər yeni xəbərin başlığını və qısa mətnini Google Gemini (pulsuz plan) ilə öz sözlərimizlə yenidən yazır. Faktlar və rəqəmlər dəyişmir; başlıqdakı rəqəmlər uyğun gəlməsə, orijinal başlıq qalır. Yazılanlar `scripts/rewrites.json`-da saxlanılır ki, eyni xəbər iki dəfə göndərilməsin.
-Quraşdırma: aistudio.google.com/apikey-də pulsuz açar yarat, sonra repoda Settings → Secrets and variables → Actions → New repository secret: adı `GEMINI_API_KEY`, dəyəri açar. Açar yoxdursa və ya limit dolubsa, xəbər müvəqqəti orijinal başlıqla görünür.
+## Xəbərlərin yazılması
+`scripts/rewrite.py` hər yeni xəbəri Google Gemini (pulsuz plan) ilə öz sözlərimizlə yazır: başlıq, giriş və 2-5 abzaslıq mətn. Mənbə mətni lentdən və ya xəbər səhifəsindən götürülür, yalnız müvəqqəti istifadə olunur, repoya və sayta düşmür. Faktlar və rəqəmlər dəyişmir; mənbədə olmayan rəqəm çıxsa, mətn atılır.
+Xəbər saytın içində açılır, xarici sayta keçid yoxdur. Hər xəbərin sonunda "Mənbə: ..." yazılır, şəkillərin üstündə "Foto: ..." göstərilir.
+Quraşdırma: aistudio.google.com-da pulsuz açar yarat, repoda Settings → Secrets and variables → Actions → `GEMINI_API_KEY`. Hələ yenidən yazılmamış xəbərlər, kifayət qədər yazılmış xəbər yığılanda lentdə göstərilmir.
 
 ## Müəllif hüququ
-Tam mətn köçürülmür: yalnız öz sözlərimizlə yazılmış başlıq və qısa mətn, mənbə adı və orijinala keçid.
-Şəkillər öz serverimizə köçürülmür, birbaşa mənbə saytdan göstərilir. Şəkilləri tam söndürmək üçün `feeds.json`-da `"show_images": false` yaz.
+Mətn sözbəsöz köçürülmür, yalnız öz sözlərimizlə yazılmış variant göstərilir və mənbə adı qeyd olunur. Şəkillər mənbə saytların serverindən göstərilir; şəkilləri tam söndürmək üçün `feeds.json`-da `"show_images": false` yaz.
 
 ## Bir dəfəlik quraşdırma (GitHub)
 1. github.com/new — adı məsələn `axin`, **Public**, README-siz boş repo.

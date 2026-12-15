@@ -21,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "scripts" / "feeds.json"
 OUT = ROOT / "site" / "data" / "news.json"
+BODIES = ROOT / ".bodies.json"
 UA = "Mozilla/5.0 (compatible; AxinNewsBot/1.0; RSS reader)"
 MAX_BYTES = 6 * 1024 * 1024
 SNIPPET = 220
@@ -198,7 +199,8 @@ def parse_feed(data, feed):
                 "title": text(it, "title"),
                 "link": text(it, "link") or text(it, "guid"),
                 "date": text(it, "pubDate") or text(it, "dc:date"),
-                "desc": desc,  # content:encoded (tam mətn) qəsdən götürülmür
+                "desc": desc,
+                "full": text(it, "content:encoded"),  # yalnız yenidən yazmaq üçün, sayta düşmür
                 "cat": text(it, "category"),
                 "image": find_image(it, desc, base),
             })
@@ -220,6 +222,7 @@ def parse_feed(data, feed):
             "cat": map_cat(r["cat"], title),
             "rawCat": strip_html(r["cat"])[:40],
             "time": (d or datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "_body": strip_html(r.get("full") or r["desc"])[:6000],
         })
     return out
 
@@ -312,6 +315,13 @@ def main(argv):
             it["image"] = ""
         items.append(it)
     items = dedupe(items)[: cfg.get("max_items", 300)]
+    # Orijinal tam mətn yalnız müvəqqəti fayla yazılır (repoya və sayta düşmür)
+    bodies = {}
+    for it in items:
+        b = it.pop("_body", "")
+        if b:
+            bodies[it["url"]] = b
+    BODIES.write_text(json.dumps(bodies, ensure_ascii=False), encoding="utf-8")
     data = {
         "updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "count": len(items),
