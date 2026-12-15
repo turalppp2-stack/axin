@@ -71,10 +71,17 @@ def call(batch, token):
         ENDPOINT, data=json.dumps(payload).encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                  "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        body = json.loads(r.read().decode("utf-8"))
-    content = body["choices"][0]["message"]["content"]
-    return json.loads(content).get("items", [])
+    with urllib.request.urlopen(req, timeout=90) as r:
+        raw = r.read().decode("utf-8", "replace")
+    try:
+        body = json.loads(raw)
+        content = body["choices"][0]["message"]["content"] or ""
+    except (ValueError, KeyError, IndexError, TypeError):
+        raise ValueError(f"gözlənilməz cavab: {raw[:300]!r}")
+    m = re.search(r"\{.*\}", content, re.S)  # ```json ... ``` içindədirsə də götür
+    if not m:
+        raise ValueError(f"cavabda JSON yoxdur: {content[:300]!r}")
+    return json.loads(m.group(0)).get("items", [])
 
 
 def clean(s, limit):
