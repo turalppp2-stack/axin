@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NEWS = ROOT / "site" / "data" / "news.json"
 CACHE = ROOT / "scripts" / "rewrites.json"
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
-MODELS = [m for m in [os.environ.get("AXIN_MODEL"), "gemini-2.5-flash", "gemini-flash-latest"] if m]
+MODELS = []  # main() doldurur: AXIN_MODEL, sonra açarın gördüyü flash modelləri
 PAUSE = 7  # saniyə; pulsuz plan dəqiqədə ~10 sorğu buraxır
 BATCH = 15
 MAX_CALLS = int(os.environ.get("AXIN_MAX_CALLS", "10"))
@@ -67,16 +67,54 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 OPENER = urllib.request.build_opener(_NoRedirect)
 
 
+def list_models(token):
+    """Açarın işlədə bildiyi 'flash' modellərini tapır (adları jurnala yazılır, açar yox)."""
+    req = urllib.request.Request(
+        "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+        headers={"x-goog-api-key": token, "User-Agent": "axin-news-rewriter/1.0"})
+    try:
+        with OPENER.open(req, timeout=30) as r:
+            data = json.loads(r.read().decode("utf-8"))
+    except Exception as e:
+        log(f"Model siyahısı alınmadı: {e}")
+        return []
+    bad = ("image", "tts", "live", "audio", "embedding", "thinking", "exp", "native", "robotics", "computer")
+    names = []
+    for m in data.get("models", []):
+        n = m.get("name", "").replace("models/", "")
+        if "flash" in n and "generateContent" in m.get("supportedGenerationMethods", []) \
+                and not any(b in n for b in bad):
+            names.append(n)
+
+    def rank(n):
+        ver = [float(x) for x in re.findall(r"gemini-(\d+(?:\.\d+)?)", n)] or [0.0]
+        return ("lite" in n, "preview" in n, -ver[0], n)
+    names.sort(key=rank)
+    log("Mövcud flash modelləri: " + ", ".join(names[:12]))
+    return names
+
+
 def call(batch, token):
-    while True:
+    """İşləyən model tapılana qədər sırayla sınayır; işləyən model növbəti paketlər üçün qalır."""
+    last = None
+    for model in list(MODELS):
         try:
-            return _call(MODELS[0], batch, token)
+            out = _call(model, batch, token)
+            if MODELS[0] != model:
+                MODELS.remove(model)
+                MODELS.insert(0, model)
+            return out
         except urllib.error.HTTPError as e:
-            if e.code == 404 and len(MODELS) > 1:  # model adı köhnəlibsə, növbətini sına
-                log(f"Model {MODELS[0]} tapılmadı, {MODELS[1]} sınanır")
-                MODELS.pop(0)
+            if e.code in (404, 500, 503):
+                log(f"Model {model}: {e.code}, növbəti sınanır")
+                last = e
                 continue
             raise
+        except (TimeoutError, OSError) as e:
+            log(f"Model {model}: {e}, növbəti sınanır")
+            last = e
+            continue
+    raise last or RuntimeError("model yoxdur")
 
 
 def _call(model, batch, token):
@@ -95,7 +133,7 @@ def _call(model, batch, token):
         endpoint, data=json.dumps(payload).encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                  "Accept": "application/json", "User-Agent": "axin-news-rewriter/1.0"})
-    with OPENER.open(req, timeout=90) as r:
+    with OPENER.open(req, timeout=120) as r:
         raw = r.read().decode("utf-8", "replace")
         info = f"{r.status} {r.headers.get('Content-Type')} {r.headers.get('Server')} {r.geturl()}"
     try:
@@ -130,6 +168,10 @@ def main():
 
     calls = 0
     if token and todo:
+        found = list_models(token)
+        for m in [os.environ.get("AXIN_MODEL")] + found + ["gemini-flash-latest", "gemini-flash-lite-latest"]:
+            if m and m not in MODELS:
+                MODELS.append(m)
         for n in range(0, len(todo), BATCH):
             if calls >= MAX_CALLS:
                 log("Bu dəfəlik limit doldu; qalanları növbəti dəfə.")
