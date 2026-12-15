@@ -8,7 +8,7 @@ Hər ekranda bir xəbər. Barmaqla yuxarı sürüşdürürsən, növbəti xəbə
 - Sayt (`site/index.html`) hər 3 dəqiqədən bir yeni xəbər olub-olmadığını yoxlayır və "N yeni xəbər" düyməsi göstərir.
 
 ## Mənbələr (`scripts/feeds.json`)
-Oxu.az, Report, APA, Modern.az, Sia.az (15 Dek 2026 yoxlanıb). Yeni sayt əlavə etmək üçün siyahıya bir sətir yaz.
+Oxu.az, APA, Modern.az, Sia.az (15 Dek 2026 yoxlanıb; Report GitHub serverlərini blokladığı üçün söndürülüb). Yeni sayt əlavə etmək üçün siyahıya bir sətir yaz.
 Bir lent xəta versə, qalanları işləməyə davam edir; köhnə xəbərlər 48 saat saxlanılır.
 
 ## Müəllif hüququ

@@ -1,11 +1,11 @@
 {
-  "_qeyd": "Xəbər lentləri. enabled=false olanlar söndürülüb. 15 Dek 2026 yoxlanıb: ilk 5-i işləyir.",
+  "_qeyd": "Xəbər lentləri. enabled=false olanlar söndürülüb. 15 Dek 2026 yoxlanıb: Oxu.az, APA, Modern.az, Sia.az GitHub-dan işləyir; Report bloklayır.",
   "show_images": true,
   "keep_hours": 48,
   "max_items": 300,
   "feeds": [
     {"id": "oxu",    "name": "Oxu.az",    "url": "https://oxu.az/feed",         "enabled": true},
-    {"id": "report", "name": "Report",    "url": "https://report.az/rss/",      "enabled": true},
+    {"id": "report", "name": "Report",    "url": "https://report.az/rss/",      "enabled": false, "_qeyd": "GitHub serverlərinə 403 qaytarır"},
     {"id": "apa",    "name": "APA",       "url": "https://apa.az/rss",          "enabled": true},
     {"id": "modern", "name": "Modern.az", "url": "https://modern.az/rss",       "enabled": true},
     {"id": "sia",    "name": "Sia.az",    "url": "https://sia.az/feed.php",     "enabled": true},
