@@ -26,7 +26,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NEWS = ROOT / "site" / "data" / "news.json"
 CACHE = ROOT / "scripts" / "rewrites.json"
-ENDPOINT = "https://models.github.ai/inference/chat/completions"
+ENDPOINTS = [
+    "https://models.github.ai/inference/chat/completions",
+    "https://models.inference.ai.azure.com/chat/completions",  # köhnə ünvan, ehtiyat
+]
 MODEL = os.environ.get("AXIN_MODEL", "openai/gpt-4.1-mini")
 BATCH = 15
 MAX_CALLS = int(os.environ.get("AXIN_MAX_CALLS", "6"))
@@ -65,8 +68,19 @@ OPENER = urllib.request.build_opener(_NoRedirect)
 
 
 def call(batch, token):
+    last = None
+    for ep in ENDPOINTS:
+        try:
+            return _call(ep, batch, token)
+        except ValueError as e:
+            log(f"{ep}: {e}")
+            last = e
+    raise last
+
+
+def _call(endpoint, batch, token):
     payload = {
-        "model": MODEL,
+        "model": MODEL if "github.ai" in endpoint else MODEL.split("/")[-1],
         "temperature": 0.4,
         "response_format": {"type": "json_object"},
         "messages": [
@@ -76,17 +90,18 @@ def call(batch, token):
         ],
     }
     req = urllib.request.Request(
-        ENDPOINT, data=json.dumps(payload).encode("utf-8"), method="POST",
+        endpoint, data=json.dumps(payload).encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                  "Accept": "application/json", "User-Agent": "axin-news-rewriter/1.0",
                  "X-GitHub-Api-Version": "2022-11-28"})
     with OPENER.open(req, timeout=90) as r:
         raw = r.read().decode("utf-8", "replace")
+        info = f"{r.status} {r.headers.get('Content-Type')} {r.headers.get('Server')} {r.geturl()}"
     try:
         body = json.loads(raw)
         content = body["choices"][0]["message"]["content"] or ""
     except (ValueError, KeyError, IndexError, TypeError):
-        raise ValueError(f"gözlənilməz cavab: {raw[:300]!r}")
+        raise ValueError(f"gözlənilməz cavab [{info}]: {raw[:300]!r}")
     m = re.search(r"\{.*\}", content, re.S)  # ```json ... ``` içindədirsə də götür
     if not m:
         raise ValueError(f"cavabda JSON yoxdur: {content[:300]!r}")
