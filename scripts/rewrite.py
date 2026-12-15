@@ -56,6 +56,14 @@ def digits(s):
     return sorted(re.findall(r"\d+", s))
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise urllib.error.HTTPError(req.full_url, code, f"yönləndirmə -> {newurl}", headers, fp)
+
+
+OPENER = urllib.request.build_opener(_NoRedirect)
+
+
 def call(batch, token):
     payload = {
         "model": MODEL,
@@ -70,8 +78,9 @@ def call(batch, token):
     req = urllib.request.Request(
         ENDPOINT, data=json.dumps(payload).encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
-                 "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=90) as r:
+                 "Accept": "application/json", "User-Agent": "axin-news-rewriter/1.0",
+                 "X-GitHub-Api-Version": "2022-11-28"})
+    with OPENER.open(req, timeout=90) as r:
         raw = r.read().decode("utf-8", "replace")
     try:
         body = json.loads(raw)
@@ -114,7 +123,7 @@ def main():
             try:
                 out = call([(it["src_title"], it["src_summary"]) for it in chunk], token)
             except urllib.error.HTTPError as e:
-                log(f"Xidmət xətası {e.code}: {e.read()[:200]!r}")
+                log(f"Xidmət xətası {e.code} {e.msg}: {(e.read() if e.fp else b'')[:200]!r}")
                 if e.code in (401, 403, 429):
                     break
                 continue
