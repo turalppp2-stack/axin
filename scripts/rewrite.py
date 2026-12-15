@@ -40,6 +40,7 @@ Hər birini öz sözlərinlə, fərqli cümlə quruluşu ilə yenidən yaz.
 
 Qaydalar:
 - Mənanı, faktları, adları, yerləri, tarixləri və BÜTÜN rəqəmləri olduğu kimi saxla. Heç bir yeni məlumat əlavə etmə, heç nəyi şişirtmə.
+- Ehtimal və qətiyyəti dəyişmə: "edə bilər", "planlaşdırılır", "nəzərdə tutulur" kimi ifadələri qəti "edəcək"ə çevirmə. Mətndə olmayan söz (məsələn "gündəlik", "ilk dəfə") əlavə etmə.
 - Başlıq qısa, aydın, təbii Azərbaycan dilində olsun, ən çox 110 simvol. Klikbeyt yazma. "VİDEO", "FOTO" kimi etiketləri at.
 - "Modern.az xəbər verir ki", "APA-nın məlumatına görə" kimi sayt istinadlarını mətndən çıxar.
 - Qısa mətn (s) varsa, onu 1-2 cümlə ilə, ən çox 200 simvol yenidən yaz. s boşdursa, boş saxla, özündən mətn uydurma.
