@@ -42,11 +42,16 @@ jobs:
           git add site/data/news.json
           git diff --cached --quiet || git commit -m "Xəbərlər yeniləndi" && git push
 
-      - uses: actions/configure-pages@v5
+      # Pages hələ yandırılmayıbsa iş xəta verməsin (hər 15 dəq xəta məktubu gəlməsin)
+      - id: pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true
 
-      - uses: actions/upload-pages-artifact@v3
+      - if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
       - id: deploy
+        if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
