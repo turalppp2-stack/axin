@@ -11,7 +11,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read   # başlıqları yenidən yazmaq üçün GitHub Models (pulsuz)
 
 concurrency:
   group: xeberler
@@ -37,7 +36,7 @@ jobs:
       - name: Başlıqları öz sözlərimizlə yaz
         run: python scripts/rewrite.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
       - name: news.json-u saxla
         # Commit həm köhnə xəbərləri yadda saxlayır, həm də GitHub-un 60 gün sonra

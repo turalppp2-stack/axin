@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Xəbər başlıqlarını və qısa mətnləri öz sözlərimizlə yenidən yazır.
 
-GitHub Models (GitHub-un pulsuz süni intellekt xidməti) ilə işləyir; açar
-lazım deyil, iş GitHub-un öz GITHUB_TOKEN-i ilə gedir. Pulsuz limit gündə
-təxminən 150 sorğudur, ona görə xəbərlər paket-paket (hər sorğuda 15 xəbər)
-göndərilir və hər işə salınmada ən çox MAX_CALLS sorğu edilir.
+Google Gemini API-nin pulsuz planı ilə işləyir. Açar repo sirrində saxlanılır:
+Settings → Secrets and variables → Actions → GEMINI_API_KEY. Açar yoxdursa,
+xəbərlər orijinal başlıqla göstərilir. Pulsuz limitə sığmaq üçün xəbərlər
+paket-paket (hər sorğuda 15 xəbər) göndərilir və hər işə salınmada ən çox
+MAX_CALLS sorğu edilir.
 
 Qaydalar:
 - Faktlar, adlar, rəqəmlər dəyişmir, yeni məlumat əlavə edilmir.
@@ -19,6 +20,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -26,13 +28,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NEWS = ROOT / "site" / "data" / "news.json"
 CACHE = ROOT / "scripts" / "rewrites.json"
-ENDPOINTS = [
-    "https://models.github.ai/inference/chat/completions",
-    "https://models.inference.ai.azure.com/chat/completions",  # köhnə ünvan, ehtiyat
-]
-MODEL = os.environ.get("AXIN_MODEL", "openai/gpt-4.1-mini")
+ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+MODELS = [m for m in [os.environ.get("AXIN_MODEL"), "gemini-2.5-flash", "gemini-flash-latest"] if m]
+PAUSE = 7  # saniyə; pulsuz plan dəqiqədə ~10 sorğu buraxır
 BATCH = 15
-MAX_CALLS = int(os.environ.get("AXIN_MAX_CALLS", "6"))
+MAX_CALLS = int(os.environ.get("AXIN_MAX_CALLS", "10"))
 
 PROMPT = """Sən Azərbaycan dilində xəbər redaktorusan. Sənə JSON siyahısında xəbər başlıqları (t) və qısa mətnlər (s) verilir.
 Hər birini öz sözlərinlə, fərqli cümlə quruluşu ilə yenidən yaz.
@@ -68,19 +68,21 @@ OPENER = urllib.request.build_opener(_NoRedirect)
 
 
 def call(batch, token):
-    last = None
-    for ep in ENDPOINTS:
+    while True:
         try:
-            return _call(ep, batch, token)
-        except ValueError as e:
-            log(f"{ep}: {e}")
-            last = e
-    raise last
+            return _call(MODELS[0], batch, token)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and len(MODELS) > 1:  # model adı köhnəlibsə, növbətini sına
+                log(f"Model {MODELS[0]} tapılmadı, {MODELS[1]} sınanır")
+                MODELS.pop(0)
+                continue
+            raise
 
 
-def _call(endpoint, batch, token):
+def _call(model, batch, token):
+    endpoint = ENDPOINT
     payload = {
-        "model": MODEL if "github.ai" in endpoint else MODEL.split("/")[-1],
+        "model": model,
         "temperature": 0.4,
         "response_format": {"type": "json_object"},
         "messages": [
@@ -92,8 +94,7 @@ def _call(endpoint, batch, token):
     req = urllib.request.Request(
         endpoint, data=json.dumps(payload).encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
-                 "Accept": "application/json", "User-Agent": "axin-news-rewriter/1.0",
-                 "X-GitHub-Api-Version": "2022-11-28"})
+                 "Accept": "application/json", "User-Agent": "axin-news-rewriter/1.0"})
     with OPENER.open(req, timeout=90) as r:
         raw = r.read().decode("utf-8", "replace")
         info = f"{r.status} {r.headers.get('Content-Type')} {r.headers.get('Server')} {r.geturl()}"
@@ -114,7 +115,7 @@ def clean(s, limit):
 
 
 def main():
-    token = os.environ.get("GITHUB_TOKEN", "")
+    token = os.environ.get("GEMINI_API_KEY", "").strip()
     data = json.loads(NEWS.read_text(encoding="utf-8"))
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     items = data["items"]
@@ -134,12 +135,14 @@ def main():
                 log("Bu dəfəlik limit doldu; qalanları növbəti dəfə.")
                 break
             chunk = todo[n:n + BATCH]
+            if calls:
+                time.sleep(PAUSE)
             calls += 1
             try:
                 out = call([(it["src_title"], it["src_summary"]) for it in chunk], token)
             except urllib.error.HTTPError as e:
-                log(f"Xidmət xətası {e.code} {e.msg}: {(e.read() if e.fp else b'')[:200]!r}")
-                if e.code in (401, 403, 429):
+                log(f"Xidmət xətası {e.code}: {(e.read() if e.fp else b'')[:200]!r}")
+                if e.code in (400, 401, 403, 404, 429):
                     break
                 continue
             except Exception as e:  # şəbəkə və ya JSON xətası: bu paketi keç
@@ -161,7 +164,7 @@ def main():
                 ok += 1
             log(f"Paket {calls}: {ok}/{len(chunk)} yenidən yazıldı")
     elif not token:
-        log("GITHUB_TOKEN yoxdur; yenidən yazma keçildi.")
+        log("GEMINI_API_KEY sirri yoxdur; xəbərlər orijinal başlıqla qalır.")
 
     live = set()
     done = 0

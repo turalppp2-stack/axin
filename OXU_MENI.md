@@ -12,7 +12,8 @@ Oxu.az, APA, Modern.az, Sia.az (15 Dek 2026 yoxlanıb; Report GitHub serverləri
 Bir lent xəta versə, qalanları işləməyə davam edir; köhnə xəbərlər 48 saat saxlanılır.
 
 ## Başlıqların yenidən yazılması
-`scripts/rewrite.py` hər yeni xəbərin başlığını və qısa mətnini GitHub Models (pulsuz süni intellekt, `openai/gpt-4.1-mini`) ilə öz sözlərimizlə yenidən yazır. Faktlar və rəqəmlər dəyişmir; başlıqdakı rəqəmlər uyğun gəlməsə, orijinal başlıq qalır. Yazılanlar `scripts/rewrites.json`-da saxlanılır ki, eyni xəbər iki dəfə göndərilməsin. Pulsuz limit gündə ~150 sorğudur (hər sorğuda 15 xəbər); limit dolsa, xəbər müvəqqəti orijinal başlıqla görünür.
+`scripts/rewrite.py` hər yeni xəbərin başlığını və qısa mətnini Google Gemini (pulsuz plan) ilə öz sözlərimizlə yenidən yazır. Faktlar və rəqəmlər dəyişmir; başlıqdakı rəqəmlər uyğun gəlməsə, orijinal başlıq qalır. Yazılanlar `scripts/rewrites.json`-da saxlanılır ki, eyni xəbər iki dəfə göndərilməsin.
+Quraşdırma: aistudio.google.com/apikey-də pulsuz açar yarat, sonra repoda Settings → Secrets and variables → Actions → New repository secret: adı `GEMINI_API_KEY`, dəyəri açar. Açar yoxdursa və ya limit dolubsa, xəbər müvəqqəti orijinal başlıqla görünür.
 
 ## Müəllif hüququ
 Tam mətn köçürülmür: yalnız öz sözlərimizlə yazılmış başlıq və qısa mətn, mənbə adı və orijinala keçid.
