@@ -35,7 +35,7 @@ ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/openai/chat/complet
 MODELS = []  # main() doldurur: AXIN_MODEL, sonra açarın gördüyü flash modelləri
 BUDGET = 300  # saniyə; iş GitHub-un vaxt limitinə düşməsin
 PAUSE = 7  # saniyə; pulsuz plan dəqiqədə ~10 sorğu buraxır
-BATCH = 5
+BATCH = 8
 VERSION = 2  # keşdəki köhnə (yalnız başlıq) yazılar yenidən işlənsin
 MAX_CALLS = int(os.environ.get("AXIN_MAX_CALLS", "10"))
 
@@ -117,7 +117,7 @@ def call(batch, token):
                 MODELS.insert(0, model)
             return out
         except urllib.error.HTTPError as e:
-            if e.code in (404, 500, 503):
+            if e.code in (404, 429, 500, 503):  # hər modelin öz limiti var
                 log(f"Model {model}: {e.code}, növbəti sınanır")
                 last = e
                 continue
@@ -145,7 +145,7 @@ def _call(model, batch, token):
         endpoint, data=json.dumps(payload).encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                  "Accept": "application/json", "User-Agent": "axin-news-rewriter/1.0"})
-    with OPENER.open(req, timeout=90) as r:
+    with OPENER.open(req, timeout=50) as r:
         raw = r.read().decode("utf-8", "replace")
         info = f"{r.status} {r.headers.get('Content-Type')} {r.headers.get('Server')} {r.geturl()}"
     try:
@@ -192,6 +192,7 @@ def main():
     token = os.environ.get("GEMINI_API_KEY", "").strip()
     data = json.loads(NEWS.read_text(encoding="utf-8"))
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    meta = cache.pop("_meta", {}) if isinstance(cache.get("_meta"), dict) else {}
     items = data["items"]
 
     # Hər xəbərin orijinalı src_title/src_summary-də saxlanılır
@@ -220,7 +221,7 @@ def main():
     calls = 0
     if token and todo:
         found = list_models(token)
-        for m in [os.environ.get("AXIN_MODEL")] + found + ["gemini-flash-latest", "gemini-flash-lite-latest"]:
+        for m in [os.environ.get("AXIN_MODEL"), meta.get("model")] + found + ["gemini-flash-latest", "gemini-flash-lite-latest"]:
             if m and m not in MODELS:
                 MODELS.append(m)
         started = time.time()
@@ -290,6 +291,9 @@ def main():
             it["body"] = []
             it["rw"] = False
     cache = {k: v for k, v in cache.items() if k in live}
+    if MODELS and calls:
+        meta["model"] = MODELS[0]  # növbəti dəfə işləyən modeldən başla
+    cache["_meta"] = meta
 
     data["rewritten"] = done
     NEWS.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
