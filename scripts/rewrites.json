@@ -1,354 +1,6 @@
 {
-"532516da5b8c6c73": {
-"t": "Usman Nurməhəmmədov Həbiblə UFC-yə mümkün keçidini müzakirə edib",
-"s": "Rusiyalı MMA idmançısı Usman Nurməhəmmədov əmisi oğlu Həbib Nurməhəmmədovla UFC-yə transferi ilə bağlı apardığı söhbətin təfərrüatını bölüşüb."
-},
-"db4075d8b1cee2a5": {
-"t": "Kənd təsərrüfatı məhsulları istehsalçılarına vergi güzəşti nəzərdə tutulur",
-"s": "Vergi uçotunda olmayan fiziki şəxslərin öz istehsal etdikləri bitkiçilik və heyvandarlıq məhsullarının ilkin emal gəlirlərinin vergidən azad edilməsi planlaşdırılır."
-},
-"0753e4a321ea0cb4": {
-"t": "Biləsuvar Günəş Elektrik Stansiyası ilin sonunadək istifadəyə verilə bilər",
-"s": ""
-},
-"dbdb6a2ef127c223": {
-"t": "Azərbaycanda Aİ-92 benzini və dizel kimyəvi nişanlanacaq",
-"s": "Ölkədə yanacaq məhsullarının markalanması və izlənməsi sistemi qurulur. Aİ-92 markalı benzin ilə dizel üçün kimyəvi nişanlama tətbiq olunacaq."
-},
-"90ec665ba02fffa6": {
-"t": "Kuryerlər üçün aylıq 15 manat sabit vergi müəyyənləşib",
-"s": "Vergi Məcəlləsinə edilən dəyişikliklə sadə kuryer fəaliyyəti ilə məşğul olanlar üçün aylıq 15 manat həcmində sabit vergi təsdiqlənib."
-},
-"d38da1d25c64b275": {
-"t": "5000 manatadək vergi borclarının ödəniş müddəti avtomatik uzadılacaq",
-"s": "Vergi borcu 5000 manatdan az olduqda ödəniş vaxtı vergi orqanı tərəfindən avtomatlaşdırılmış şəkildə uzadılacaq. Qərar parlamentdə üçüncü oxunuşda qəbul edilib."
-},
-"6c4922d03b7a3396": {
-"t": "Vergi borcuna görə gecikmə faizi iki dəfə azaldılır",
-"s": "Verginin gecikdirilməsinə görə hesablanan gündəlik faiz dərəcəsi 0,1 faizdən 0,05 faizə endirilir."
-},
-"d228287da517889d": {
-"t": "Beyləqanda vəkil Fərhad Hümbətov vəfat edib",
-"s": "Beyləqan Rayon Vəkil Bürosunun vəkili Fərhad Hümbətov dünyasını dəyişib."
-},
-"bb618fd73cf1582b": {
-"t": "Söküntü yerində tikilən binalardan verilən sahələr vergidən azad edilir",
-"s": "Sökülən binanın əvəzinə tikilən yeni binada mülkiyyətçilərə kompensasiya olaraq təqdim edilən yaşayış və qeyri-yaşayış sahələri vergidən azad olunacaq."
-},
-"55ed58e4fe91b251": {
-"t": "Yaşayış sahələrinin kirayəsindən 10 faiz vergi tutulacaq",
-"s": "Kirayəçi vergi uçotunda olmayan fiziki şəxs olduqda, kirayəyə verən yaşayış sahəsinə görə 10 faiz, digər əmlaka görə isə 14 faiz dərəcəsi ilə vergi ödəyəcək."
-},
-"acb8387ebdb9868b": {
-"t": "Ötən sutkada 34 cinayət faktının üstü açılıb",
-"s": ""
-},
-"a96868fe4d11e20f": {
-"t": "DSMF-nin gələn il üzrə büdcəsi parlamentdə üçüncü oxunuşda təsdiqlənib",
-"s": ""
-},
-"532a995b091f887e": {
-"t": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv edilir",
-"s": ""
-},
-"2fb88c63dac84ff3": {
-"t": "Gözəllik salonları POS-terminal ödənişlərinə görə daha az vergi ödəyəcək",
-"s": ""
-},
-"47714c8850709a21": {
-"t": "Lotereya və idman mərcləri üzrə uduşlara yeni vergi qaydası tətbiq olunacaq",
-"s": "Bəzi lotereya və idman mərc oyunlarında qazanılan 500 manatadək pul və əşya uduşları gəlir vergisindən azad ediləcək. Məsələ Milli Məclisin iclasında müzakirə olunub."
-},
-"4f33368aaa42e9ba": {
-"t": "Bakıda ödənişli hərəkət zonalarından toplanan vəsait dövlət büdcəsinə köçürüləcək",
-"s": "Bakı ərazisində ödənişli hərəkət zonaları təşkil ediləcək. Bu barədə müvafiq dəyişikliklər Milli Məclisin iclasında üçüncü oxunuşda qəbul olunub."
-},
-"27b8133bba6ac6a5": {
-"t": "Məqsədli büdcə fondları ləğv edilir",
-"s": ""
-},
-"605bddac0a369af8": {
-"t": "Baytarlıq pasportunun verilməsi üçün dövlət rüsumu 30 manat müəyyən edilir",
-"s": ""
-},
-"bc798d5aaf5d3ff9": {
-"t": "Baytarlıq şəhadətnaməsi verilməsinə görə dövlət rüsumu ləğv olunur",
-"s": ""
-},
-"b9157e18c24a993e": {
-"t": "Qoyun ətinin nişanlanması üçün dövlət rüsumu 2 dəfə azaldılır",
-"s": ""
-},
-"8a02aba25540c4b8": {
-"t": "Ağıllı saatlar aksiz vergisinə cəlb olunacaq",
-"s": ""
-},
-"b1aefd21da3566ec": {
-"t": "Aksiz vergisinə cəlb edilən mobil cihazların siyahısı dəqiqləşdirilir",
-"s": ""
-},
-"8e7e800083f51bbf": {
-"t": "Onlayn ticarət üçün yeni prosedur müəyyən edilir",
-"s": ""
-},
-"ca742f05fdd673e2": {
-"t": "Ölkədaxili yükdaşıyanlara 8 faizlik sadələşdirilmiş vergi hüququ veriləcək",
-"s": ""
-},
-"381d2a433d0bc959": {
-"t": "“ƏDV geri al” sisteminin əhatə dairəsi genişləndirilir",
-"s": ""
-},
-"4e7fe1fec511b6d3": {
-"t": "Hotel və sanatoriya fəaliyyəti üçün yeni vergi güzəşti tətbiq edilir",
-"s": ""
-},
-"5bd6eb9c46d5d7fb": {
-"t": "Traktor satışı və ehtiyat hissələrinin idxalı 6 illik ƏDV-dən azad edilir",
-"s": ""
-},
-"9abc55491f4b49ea": {
-"t": "Bəzi vergi güzəştlərinin müddəti artırılır",
-"s": ""
-},
-"bbf5d0b793908a30": {
-"t": "Kiçik sahibkarlar üçün yeni vergi güzəşti tətbiq olunacaq",
-"s": ""
-},
-"0228ae1bddf78134": {
-"t": "Azərbaycanda yanacağın markalanması və izlənməsi sistemi tətbiq ediləcək",
-"s": ""
-},
-"9fea8ffd92087682": {
-"t": "Fiziki şəxslərin əmlak icarəsindən gəlir vergisi yeni qayda ilə hesablanacaq",
-"s": ""
-},
-"e884c17f81e6f97a": {
-"t": "Yerli minik avtomobili istehsalına 6 illik vergi güzəşti verilir",
-"s": ""
-},
-"67b2d85604a5861a": {
-"t": "Taksi sürücülərinin gəlirindən 1 faiz vergi tutulacaq",
-"s": "Taksi operatorları vasitəsilə sərnişindaşıma ilə məşğul olan sürücülərin gəlirindən 1 faiz dərəcəsi ilə sadələşdirilmiş vergi tutulması nəzərdə tutulur."
-},
-"ac900c02590d093e": {
-"t": "Sökülən binaların mülkiyyətçilərinə verilən yeni mənzillər vergidən azad edilir",
-"s": ""
-},
-"292665b72c785f86": {
-"t": "Mənzil satışında yeni vergi güzəşti tətbiq ediləcək",
-"s": ""
-},
-"6173d372c0610bdb": {
-"t": "İşlənmiş avtomobillərin satışı üzrə yeni qaydalar müəyyən edilir",
-"s": ""
-},
-"b8684baa4d23510e": {
-"t": "Lotereya və idman mərc oyunlarına yeni vergi rejimi tətbiq olunacaq",
-"s": ""
-},
-"52ef1b90d8cfbec8": {
-"t": "Gözəllik sahəsində çalışanlar 5 il müddətində sadələşdirilmiş vergi ödəyəcəklər",
-"s": ""
-},
-"ca80c40cc18be2f8": {
-"t": "Taksi operatorları vasitəsilə xidmət göstərənlərdən vergi tutulacaq",
-"s": ""
-},
-"22a8d33d51d15684": {
-"t": "Aqrar sahədə 100%-lik vergi azadlığı ləğv edilir, 5 illik 90%-lik güzəşt tətbiq olunacaq",
-"s": ""
-},
-"5a6351c67cfbddad": {
-"t": "Şirinləşdirilmiş mineral və qazlı içkilər aksiz vergisinə cəlb olunacaq",
-"s": ""
-},
-"20f0d9132e97c3c6": {
-"t": "Kartla ödəniş edən vətəndaşlara xərclədikləri məbləğin müəyyən hissəsi qaytarılacaq",
-"s": "ƏDV ödəyicisi olmayan obyektlərdə kartla alış-veriş edən şəxslərə xərclədikləri məbləğin 0,9 faizi geri ödəniləcək."
-},
-"0670431904875b37": {
-"t": "BSU-da Qərbi Azərbaycana qayıdış mövzusunda mühazirə təşkil olunub",
-"s": ""
-},
-"2a6787145938154b": {
-"t": "Ölkədə saatlıq əməkhaqqı sisteminin tətbiqi planlaşdırılır",
-"s": "Azərbaycanda saatlıq əməkhaqqı sisteminin tətbiq edilməsi nəzərdə tutulur. Bununla bağlı Əmək Məcəlləsinə təklif olunan dəyişiklik qəbul olunub."
-},
-"f62efd11a8dedf8b": {
-"t": "Gömrük, vergi və polis əməkdaşlarının məzuniyyət qaydası tənzimlənəcək",
-"s": "Gömrük, vergi və daxili işlər orqanları əməkdaşlarının məzuniyyətlərinin bölünməsi və başqa vaxta keçirilməsi Əmək Məcəlləsi ilə tənzimlənəcək."
-},
-"39434d7216e80d5d": {
-"t": "Əmək məzuniyyətinin başqa vaxta keçirilməsi qaydaları dəqiqləşdirilir",
-"s": "Əmək məzuniyyətinin və ya onun müəyyən hissəsinin başqa vaxta keçirilməsi halları qanunvericilikdə dəqiq müəyyən olunur."
-},
-"e7d5cd564729a9bb": {
-"t": "Minimum əmək məzuniyyətinin kompensasiya ilə əvəzlənməsi qadağan edilir",
-"s": "Bundan sonra minimum əmək məzuniyyətinin pul kompensasiyası ilə əvəz olunmasına icazə verilməyəcək."
-},
-"3885712632439521": {
-"t": "Ağdaşda 178 ağacın kəsilməsinə görə cinayət işi açılıb",
-"s": ""
-},
-"0643eb8efaf98b56": {
-"t": "Uşağa qulluq üzrə müavinətin təyin olunması qaydası dəyişir",
-"s": ""
-},
-"0f0a707d65423b99": {
-"t": "Əməkhaqqı ödənişlərinin elektron formada həyata keçirilməsi gözlənilir",
-"s": ""
-},
-"038667b5b620cb33": {
-"t": "Bakıda gənc şəxs dostları ilə atasının mağazasını qarət edib",
-"s": "Paytaxtda oğul dostları ilə birgə atasının mağazasından soyğunçuluq edib."
-},
-"8afad14151560761": {
-"t": "Bakı sakinləri Yeni ili necə qarşılamağı planlaşdırır?",
-"s": ""
-},
-"25c0c1a8ce3ea0aa": {
-"t": "Minimum əmək məzuniyyətinin pul ilə əvəzlənməsinə qadağa qoyulur",
-"s": ""
-},
-"82535bb63adccc21": {
-"t": "“Qırmızı Ürəklər” Fondu növbəti “Bayram Səbəti” xeyriyyə aksiyasını başladır",
-"s": ""
-},
-"87734ab425c46d6f": {
-"t": "Ev heyvanı saxlayanlar üçün dövlət rüsumu artırıldı",
-"s": "Parlamentin iclasında qəbul edilən qərara əsasən, it və pişiklərin baytarlıq pasportu üçün ödəniş 20 manatdan 30 manata qaldırılıb."
-},
-"2ae03de07aa1bc1b": {
-"t": "Nazir Emin Əmrullayev Cəbrayıldakı məktəbə baş çəkib",
-"s": ""
-},
-"8111c86378819fcb": {
-"t": "Məlumatlarında səhv olan şəxsiyyət vəsiqələri pulsuz dəyişdiriləcək",
-"s": "Sənəddəki məlumatlarda xəta olduqda şəxsiyyət vəsiqəsi ödənişsiz yenilənəcək. Layihə Milli Məclisdə üçüncü oxunuşda təsdiqlənib."
-},
-"05ae983a0bf68f51": {
-"t": "Sürücülük vəsiqəsinin dəyişdirilməsi barədə yeni qərar",
-"s": "Parlamentin təsdiqlədiyi qanuna əsasən, sürücülük vəsiqəsinin yenilənməsi üçün rüsum tələb olunmayacaq."
-},
-"0a5ffa06b0deec22": {
-"t": "Sürücülük vəsiqəsindəki xətalara görə təkrar rüsum ödənilməyəcək",
-"s": "Yazılışında xəta olan sürücülük vəsiqəsi pulsuz dəyişdiriləcək. Bu dəyişiklik parlamentin bugünkü iclasında üçüncü oxunuşda təsdiqlənib."
-},
-"255446a42f2a46e7": {
-"t": "Övladlığa götürülmüş bəzi uşaqlara məcburi köçkün vəsiqəsi veriləcək",
-"s": "İşğaldan sonra məcburi köçkün statusu qazanan şəxslərin övladlığa götürdüyü köçkünlərə bu status və müvafiq vəsiqə təqdim ediləcək."
-},
-"452a2c5e8a718d82": {
-"t": "Dövlət rüsumu güzəştləri və azadolma qaydaları dəqiqləşdirilir",
-"s": ""
-},
-"ef25b694fda3ffb9": {
-"t": "Azərbaycanın beynəlxalq mövqeyi və ABŞ-la tərəfdaşlığı yeni mərhələyə keçir",
-"s": ""
-},
-"0ec1a25aa2631f57": {
-"t": "Donald Tramp G20 sammitində yuxulayan kimi göründü",
-"s": "Mayamidə təşkil edilən G20 sammitində ABŞ Prezidenti Donald Trampın iclas vaxtı tez-tez gözlərini yumması və başını aşağı salması marağa səbəb olub."
-},
-"c2e6deeb21766613": {
-"t": "2027-ci ilin ehtiyac meyarı parlamentdə təsdiqlənib",
-"s": "Milli Məclis 2027-ci il üçün ehtiyac meyarının həddini 314 manat məbləğində müəyyən edən sənədi üçüncü oxunuşda qəbul edib."
-},
-"fceebd9382772958": {
-"t": "Gələn il üçün ehtiyac meyarının artırılması təsdiqləndi",
-"s": "Milli Məclisin plenar iclasında 2027-ci ildə Azərbaycanda ehtiyac meyarının 314 manat həcmində müəyyən olunması təklif edilib."
-},
-"cdb1b7bd1608b7c8": {
-"t": "İstedadlı məktəblilər eksternat qaydasında imtahanda iştirak ediblər",
-"s": ""
-},
-"daee5f0054cece1f": {
-"t": "Mehriban Əliyeva ABŞ-nin birinci xanımı Melaniya Trampa minnətdarlıq bildirib",
-"s": "Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva G20 Sammiti çərçivəsində Melaniya Trampın rəhbərlik etdiyi \"Gələcəyi birlikdə təşviq edirik\" təşkilatının tədbiri ilə bağlı minnətdarlıq edib."
-},
-"a50c479fd95d5e30": {
-"t": "Zərərli vərdişlərdən uzaq duraraq gələcəyimizi qoruyaq",
-"s": ""
-},
-"4a7ef28f4552b53f": {
-"t": "Gələn il Azərbaycanda yaşayış minimumu 4,6 faiz yüksələcək",
-"s": ""
-},
-"9e895a5d222d56f1": {
-"t": "Moskvada yağan güclü qar nəqliyyatın işini çətinləşdirib, 76 reys gecikib",
-"s": ""
-},
-"a77514e8ff44c789": {
-"t": "İndoneziya Türkiyə ilə \"S-400\" alqı-satqısına dair rəsmi açıqlama verib",
-"s": "İndoneziya hökuməti Rusiyanın \"S-400\" zenit-raket komplekslərini Türkiyədən almaqla bağlı hələlik hər hansı qərar vermədiyini bildirib."
-},
-"502511d42949b6b6": {
-"t": "Dövlət başçısının sosial şəbəkə hesablarında G20 Sammitinin I plenar sessiyasından video yayımlanıb",
-"s": "Prezident İlham Əliyevin sosial media hesablarında Mayami şəhərində G20 Sammitinin I plenar sessiyasındakı iştirakını əks etdirən videoçarx təqdim olunub."
-},
-"d50f7458f878d11b": {
-"t": "İşsizlikdən Sığorta Fondunun 2027-ci il üçün büdcəsi 319,2 milyon manat həcmində müəyyənləşib",
-"s": ""
-},
-"a891cb4c10c22019": {
-"t": "Parlament Azərbaycanda iki sosial müavinətin artırılmasını bəyəndi",
-"s": "Milli Məclis uşağın anadan olmasına görə ödənilən müavinətin 600 manatdan 1500 manata qaldırılmasını təsdiqləyib. Eyni zamanda dəfn xərclərinin də artırılması planlaşdırılır."
-},
-"be727cf0d8f4cc84": {
-"t": "Gələn il üzrə İSF-nin büdcə layihəsi parlamentdə qəbul olunub",
-"s": ""
-},
-"8154522553221e1c": {
-"t": "Parlament DSMF-nin 2027-ci il büdcə layihəsini təsdiqlədi",
-"s": "Milli Məclis tərəfindən təsdiqlənən 2027-ci il büdcəsinin gəlirləri 39,3 milyard manat, xərcləri isə 42,4 milyard manat təşkil edib."
-},
-"03aaa7102355fbca": {
-"t": "İşsizlik ödənişlərinə 36 milyon manat vəsait yönəldiləcək",
-"s": "2027-ci ildə işsizlikdən sığorta ödənişlərinin maliyyələşdirilməsi üçün 36 milyon manat ayrılması nəzərdə tutulur."
-},
-"e557c9c7e982a7ee": {
-"t": "Dövlət büdcəsindən DSMF-yə ayrılan vəsait 100 milyon manat azaldılır",
-"s": "2027-ci ildə Dövlət Sosial Müdafiə Fonduna dövlət büdcəsindən 1 milyard 600 milyon manat vəsaitin ayrılması planlaşdırılır."
-},
 "a6f73d11de8b3768": {
 "t": "“Böyük Qayıdışa dair II Dövlət Proqramı”nın layihəsi tərtib olunub",
-"s": ""
-},
-"93ffec4e8686d70e": {
-"t": "İkinci əl avtomobil satışında yeni qayda təklif olunub",
-"s": "Parlamentin iclasında istismar müddəti 5 ildən çox olmayan işlənmiş avtomobillərin satışında ƏDV-nin yalnız ticarət əlavəsindən hesablanması təklifi bəyənilib."
-},
-"58bcd0ce646063ea": {
-"t": "Tramp Hindistanın Baş naziri ilə bağlı zarafat edib",
-"s": "ABŞ Prezidenti Donald Tramp G20 sammitində zarafatla bildirib ki, prezidentlik müddəti bitdikdən sonra Hindistanın baş naziri postuna namizəd olacaq."
-},
-"2e11140dcfac3071": {
-"t": "Azərbaycanda konsertlərə beşillik vergi güzəşti şamil olunacaq",
-"s": ""
-},
-"83c70a6e5ea8de2f": {
-"t": "Qazlı içkilər və çipslər üçün aksiz vergisi müəyyən edilir",
-"s": "2027-ci il yanvarın 1-dən çipslərin hər kiloqramına 1 manat, şirinləşdirilmiş mineral və qazlı içkilərin litrinə isə 0,10 manat aksiz vergisi tətbiq olunacaq."
-},
-"5f07e128db1f7a1e": {
-"t": "Maaşlar yalnız işçilərin seçdiyi hesablar vasitəsilə ödəniləcək",
-"s": "2027-ci il aprelin 1-dən maaş və digər ödənişlər yalnız nağdsız formada, işçinin şəxsi seçimi olan ödəniş hesabına köçürülməlidir."
-},
-"4aa4d74c49261ed2": {
-"t": "Bir saatdan az görülən işə görə ödəniş qaydası müəyyənləşdi",
-"s": "Saatlıq maaşla çalışan işçinin gündəlik iş müddəti bir saatdan az təşkil etsə də, ona minimum saatlıq əməkhaqqından aşağı məbləğ verilə bilməz."
-},
-"c3df3d9765338a4b": {
-"t": "DSMF-nin 2027-ci il üçün büdcəsi təsdiq edilib",
-"s": ""
-},
-"95fb4b1f1b1120b4": {
-"t": "İmişli rayonunda 6 kiloqram narkotik maddə ələ keçirilib",
-"s": ""
-},
-"df129ca23af9ed2a": {
-"t": "Masallıda motosikletin vurduğu 65 yaşlı kişi həyatını itirib",
 "s": ""
 },
 "6ae3ef39cbc89227": {
@@ -503,12 +155,6 @@
 "Adil Abdullayevin sözlərinə görə, dövlət nəzarəti müəssisə daxilindəki məsuliyyəti əvəzləməməli, əksinə, onun daha effektiv olmasına kömək etməlidir. O, təhlükəsizlik tədbirlərinin xərc deyil, insan kapitalına və işin davamlılığına yönəlmiş strateji investisiya olduğunu qeyd edib."
 ]
 },
-"dc2f617b8a1e4836": {
-"v": 2,
-"t": "Ağdamda ağır yol qəzası: Ölən və yaralananlar var",
-"s": "Ağdam rayonunun Əfətli kəndi ərazisində avtomobillərin toqquşması nəticəsində insan tələfatı və xəsarət alanlar qeydə alınıb.",
-"b": []
-},
 "bdb817d992a8073b": {
 "v": 2,
 "t": "Qazaxıstanlı hakimliyə namizədlər Bakıda təcrübə keçiblər",
@@ -623,12 +269,6 @@
 "Mayamidə keçirilən görüşdə Conson Prezident İlham Əliyevə bir neçə qısa sual verib. Dövlət başçısı \"plov, yoxsa kabab?\" sualına kabab, \"şahmat, yoxsa nərd?\" sualına isə nərd cavabını verib. Həmçinin o, İçərişəhəri Qız qalasından üstün tutduğunu bildirib.",
 "Qeyd edək ki, Azərbaycan Dövlət Neft Fondu 2025-ci ildən bu şirkətlə əməkdaşlıq edir. Mayami görüşündə nəqliyyat, rabitə və rəqəmsal infrastruktura mümkün investisiya qoyuluşları əsas müzakirə mövzusu olub."
 ]
-},
-"734cd2cd0aed9815": {
-"v": 2,
-"t": "UNEC əməkdaşlarına 500 manat məbləğində bayram mükafatı veriləcək",
-"s": "İqtisad Universitetinin kollektivi Yeni il və Dünya Azərbaycanlılarının Həmrəyliyi Günü münasibətilə pul mükafatı alacaq.",
-"b": []
 },
 "27f0eb9f6a12dac3": {
 "v": 2,
@@ -753,6 +393,582 @@
 "Hökumət başçısı qeyd edib ki, ölkənin iqtisadi inkişaf modelinin növbəti mərhələsi enerji potensialı, nəqliyyat-logistika və rəqəmsal infrastrukturun vəhdət şəklində inkişaf etdirilməsidir. Əsas məqsəd makroiqtisadi sabitliyi qorumaqla yanaşı, yüksək əlavə dəyər yaradan texnoloji sahələr formalaşdırmaqdır.",
 "Ölkədə rəqəmsal və innovasiya əsaslı iqtisadiyyatın sürətləndirilməsi üçün \"Rəqəmsal İnkişaf Şurası\" mühüm fəaliyyət göstərir. Şura süni intellekt, data mərkəzləri və elektron hökumət sahələrində milli texnoloji potensialın gücləndirilməsi ilə məşğul olur.",
 "Baş nazirin sözlərinə görə, Azərbaycanın regional layihələrdəki rolunu artırmaq və qeyri-neft ixracını genişləndirmək dövlətin strateji baxışının əsas hissəsidir."
+]
+},
+"0a6a1118285f4b54": {
+"v": 2,
+"t": "Banan yeyərkən edilən səhv: Ağ telləri təmizləmək olmaz",
+"s": "Diyetoloq Manuel Viso banan üzərindəki ağ liflərin sağlamlıq üçün əhəmiyyətini açıqlayıb. O, bu tellərin təmizlənməməli olduğunu bildirib.",
+"b": []
+},
+"10dedce34d29a9c3": {
+"v": 2,
+"t": "Donald Tramp: TRIPP Bəyannaməsi G20 tarixinin ən mühüm razılaşmasıdır",
+"s": "ABŞ Prezidenti Donald Tramp \"Tramp Marşrutu\" layihəsi üzrə imzalanan sənədi G20 sammitinin ən böyük uğuru adlandırıb.",
+"b": [
+"ABŞ Prezidenti Donald Tramp G20 sammitinin yekunlarına dair mətbuat konfransında \"Tramp Marşrutu\" layihəsi (TRIPP) üzrə Sazişlər Bəyannaməsinin imzalanmasını yüksək qiymətləndirib. O, bu sənədin sammitin uğurunun əsas sübutu olduğunu vurğulayıb.",
+"Dövlət başçısının sözlərinə görə, bu layihə sayəsində beş böyük ticarət ölkəsi əməkdaşlığa qoşulub. Min illərdir ayrı-ayrılıqda mövcud olan ticarət yolları artıq vahid dəhlizdə birləşdirilib.",
+"Tramp qeyd edib ki, bu layihənin əhəmiyyəti digər bütün ticarət müqavilələrini üstələyir. O, bu toplantını tarixin ən əhəmiyyətli G20 sammiti hesab etdiyini bildirib."
+]
+},
+"bec3190cae2d8c5f": {
+"v": 2,
+"t": "Gələn il əsrin ikinci ən uzunmüddətli Günəş tutulması baş verəcək",
+"s": "Gələn il avqustun 2-də Yer sakinləri əsrin ikinci ən uzunmüddətli tam Günəş tutulmasını izləmək imkanı qazanacaqlar.",
+"b": []
+},
+"76da3ba7ead2883d": {
+"v": 2,
+"t": "Kişilərin gənc qalması üçün faydalı məsləhətlər",
+"s": "Kişilərin qadınlardan daha gec qocalması üçün düzgün qidalanma, idman və dəri qulluğu ilə bağlı əsas tövsiyələr açıqlanıb.",
+"b": [
+"Mütəxəssislər bildirir ki, kişilər özlərinə düzgün qulluq etdikdə qadınlardan daha gec qocala bilərlər. Bunun üçün ilk növbədə şəkər istehlakını azaltmaq lazımdır, çünki şəkər aclıq hissini artıraraq kökəlməyə və qocalmaya səbəb olur. Həmçinin hər gün az miqdarda da olsa, ət yemək tövsiyə edilir.",
+"Gənc qalmaq üçün pəhriz və idman vacibdir. Günorta saatlarında tərəvəzlərə üstünlük vermək, hər gün ən azı bir saat təmiz havada gəzmək məsləhət görülür. Giləmeyvə, yaşıl bibər və ispanaq kimi tərəvəzləri çiy yemək orqanizmi toksinlərdən təmizləməyə kömək edir.",
+"Dəri qulluğu da unudulmamalıdır. Yaşlanma əleyhinə kremlərdən istifadə etmək dərinin sağlam görünüşünü qoruyur. Kişilər bu vasitələrdən istifadə etməkdən çəkinməməlidirlər.",
+"Kişiləri tez qocaldan 7 vərdiş müəyyən edilib: yuxusuzluq, nizamsız pəhriz, xroniki ağrılar, həddindən çox kofe və enerji içkiləri qəbulu, oksigen çatışmazlığı və azhərəkətlilik."
+]
+},
+"2e9b8413bbf39ca5": {
+"v": 2,
+"t": "Cənubi Koreyada körpəsini aclıqdan ölümə tərk edən valideynlər barəsində iş açılıb",
+"s": "Cənubi Koreyada 17 aylıq qızlarını baxımsızlıq və aclıqdan ölümə sürükləyən evli cütlük barəsində cinayət işi başlanıb, ata həbs edilib.",
+"b": []
+},
+"19999ee61db1bd61": {
+"v": 2,
+"t": "Yuxu rejiminə mənfi təsir edən beş vərdiş açıqlanıb",
+"s": "Orqanizmin bərpası və immun sisteminin tənzimlənməsi üçün vacib olan yuxu rejiminə mane olan vərdişlər müəyyən edilib.",
+"b": []
+},
+"55fbdd563cec8ec4": {
+"v": 2,
+"t": "Ermənistan Rusiyanı ticarət maneələrini aradan qaldırmağa çağırıb",
+"s": "Moskvada Ermənistan və Rusiya arasında iqtisadi əməkdaşlıq üzrə hökumətlərarası komissiyanın 25-ci iclası keçirilib.",
+"b": [
+"Moskvada keçirilən iclasa Ermənistan və Rusiya baş nazirlərinin müavinləri Mher Qriqoryan və Aleksey Overçuk həmsədrlik ediblər. Görüşdə iki ölkə arasındakı iqtisadi əlaqələrin cari vəziyyəti müzakirə olunub.",
+"Ermənistan tərəfi ticarət və iqtisadiyyat sahəsində yaranmış mövcud problemlərin, həmçinin qarşılıqlı münasibətlərdəki maneələrin aradan qaldırılmasının vacibliyini xüsusi vurğulayıb."
+]
+},
+"976cd019e981517e": {
+"v": 2,
+"t": "Zelenski: Müharibə dayansa, istefa verməyə hazıram",
+"s": "Ukrayna Prezidenti Volodimir Zelenski Rusiyanın hərbi əməliyyatları dayandıracağı halda vəzifəsindən getməyə və növbəti seçkilərə qatılmamağa hazır olduğunu bəyan edib.",
+"b": [
+"Ukrayna lideri bildirib ki, ölkədə seçkilərin təşkili üçün 60-90 günlük atəşkəs rejiminə ehtiyac var. O, həmçinin müharibənin mövcud cəbhə xətti boyunca dondurulması ehtimalına razı ola biləcəklərini qeyd edib.",
+"Zelenski Rusiya Prezidenti Vladimir Putinlə hər hansı neytral ölkədə görüşməyə hazır olduğunu diqqətə çatdırıb. Bununla belə, o, ABŞ Prezidenti Donald Trampın Moskvada görüş keçirilməsi ilə bağlı təklifini geri çevirib.",
+"Ukrayna dövlət başçısı gələcəkdə hərbi əməliyyatların yenidən bərpa olunmaması üçün ABŞ tərəfindən dəstəklənən təhlükəsizlik zəmanətlərinin mühüm əhəmiyyət kəsb etdiyini vurğulayıb."
+]
+},
+"0870fbd0c12a8141": {
+"v": 2,
+"t": "Tramp: Avropanın yardımı Zelenskinin sülh marağını azaldır",
+"s": "ABŞ Prezidenti Donald Tramp hesab edir ki, Avropadan gələn maliyyə dəstəyi Ukrayna liderinin münaqişəni saziş yolu ilə həll etmək istəyinə mənfi təsir göstərir.",
+"b": []
+},
+"6af6e58d504e75a0": {
+"v": 2,
+"t": "Dermatoloq xəbərdarlığı: İsti duşda 10 dəqiqədən çox qalmayın",
+"s": "Mütəxəssislər qış aylarında uzun müddət isti su altında qalmağın dəri problemlərinə və ekzemanın kəskinləşməsinə yol aça biləcəyini bildirirlər.",
+"b": []
+},
+"c0166a1991f61c69": {
+"v": 2,
+"t": "Naxçıvanda avtomobil 15 yaşlı piyadanı vurub",
+"s": "Naxçıvan şəhərinin Azadlıq küçəsində baş verən yol qəzası nəticəsində 2011-ci il təvəllüdlü piyada xəsarət alaraq xəstəxanaya yerləşdirilib.",
+"b": [
+"Hadisə zamanı 75-BL-517 dövlət nömrə nişanlı “Nissan” markalı nəqliyyat vasitəsi əvvəlcə “BYD” markalı maşınla toqquşub, daha sonra isə yolu keçən 15 yaşlı Əsnad Hüseynovanı vurub.",
+"Yaralı dərhal Naxçıvan Muxtar Respublika Xəstəxanasının Təcili tibbi yardım şöbəsinə çatdırılıb. Hazırda faktla bağlı araşdırma aparılır."
+]
+},
+"21dbb2f3a9195f46": {
+"v": 2,
+"t": "Tramp: Qrenlandiya artıq ABŞ-ın mülkiyyətidir",
+"s": "ABŞ Prezidenti Donald Tramp Qrenlandiyanın daimi olaraq ölkəsinin tərkibinə qatıldığını elan edib və buna görə Danimarkaya minnətdarlığını bildirib.",
+"b": []
+},
+"553e6b47ea016509": {
+"v": 2,
+"t": "Tramp: TRIPP layihəsi üçün Qarabağ münaqişəsinin həlli vacib şərt idi",
+"s": "ABŞ Prezidenti Donald Tramp bildirib ki, Ermənistan və Azərbaycan arasındakı münaqişənin sonlanması “Tramp Marşrutu”nun reallaşdırılması üçün əsas amildir.",
+"b": [
+"Mayamidə keçirilən G20 sammiti çərçivəsində Azərbaycan, Ermənistan, Türkiyə, Qazaxıstan və Özbəkistan liderləri ilə birgə sənəd imzalandığını deyən Tramp, marşrutun adının digər ölkə rəhbərləri tərəfindən seçildiyini vurğulayıb.",
+"ABŞ liderinin sözlərinə görə, Asiya ilə Avropanı birləşdirəcək bu layihə tarixi ticarət yollarının keçdiyi mühüm bir regionu əhatə edir. O, bu təşəbbüsü dünya ticarəti üçün ən böyük layihələrdən biri kimi qiymətləndirib.",
+"Tramp əlavə edib ki, bölgədəki müharibə vəziyyəti həll olunmasaydı, təhlükəsizlik problemləri səbəbindən layihənin icrası qeyri-mümkün olardı: “Bu müharibə həll olunmasaydı, buna bənzər heç nə baş verməzdi. Heç kim ora getməzdi, çünki hamını atəşə tuturdular”."
+]
+},
+"4aa20b1774bc16a1": {
+"v": 2,
+"t": "Los-Ancelesdə qaçırılan yük maşınından 28 nəfərin qalıqları tapılıb",
+"s": "Los-Ancelesdə polis qaçırılmış \"U-Haul\" markalı yük avtomobilində 28 insanın qalıqlarını aşkar edib.",
+"b": []
+},
+"78dc130dd1152af8": {
+"v": 2,
+"t": "Prezident İlham Əliyevin hesablarında Bəyannamənin imzalanma mərasimindən video paylaşılıb",
+"s": "Azərbaycan Prezidenti İlham Əliyevin sosial media hesablarında Mayamidə \"Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu haqqında Razılaşmalar Bəyannaməsi\"nin imzalanmasına dair video yerləşdirilib.",
+"b": [
+"Mayami şəhərində \"Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu haqqında Razılaşmalar Bəyannaməsi\"nin imzalanma mərasimi keçirilib.",
+"Tədbirlə bağlı hazırlanmış videoçarx Azərbaycan Prezidenti İlham Əliyevin rəsmi sosial media hesablarında nümayiş olunub."
+]
+},
+"4a5ed54a5be5c9fb": {
+"v": 2,
+"t": "Leyla Əliyeva Mayamidə təşkil edilən tədbirdə iştirak edib",
+"s": "Dekabrın 15-də Mayamidə G20 Sammiti çərçivəsində keçirilən “G20-də gələcəyi birgə formalaşdırmaq: Öhdəliklərdən sinif otaqlarına doğru” adlı tədbirdə Leyla Əliyeva iştirak edib.",
+"b": [
+"Tədbir ABŞ-nin birinci xanımı Melaniya Trampın rəhbərlik etdiyi “Gələcəyi birlikdə təşviq edirik” təşkilatının ev sahibliyi ilə baş tutub.",
+"Uşaqların rəqəmsal dövrdə inkişafını və təhlükəsizliyini hədəfləyən bu qlobal platformaya bir il ərzində 60 ölkə və 30 özəl tərəfdaş qoşulub.",
+"Təşkilat dövlət başçılarının həyat yoldaşlarını, rəhbərləri və novatorları uşaqların təhsili və texnoloji inkişafı naminə bir araya gətirir."
+]
+},
+"75254a6b5a2b3ecb": {
+"v": 2,
+"t": "Donald Tramp Mayamidəki G20 sammitinin nəticələrini yüksək qiymətləndirib",
+"s": "ABŞ Prezidenti Donald Tramp Mayamidə təşkil olunmuş G20 sammitinin son dərəcə uğurlu keçdiyini bəyan edib.",
+"b": [
+"Tramp görüşün açılışında dünya liderlərini ABŞ-da qəbul etməyin böyük şərəf olduğunu bildirib və danışıqların beynəlxalq tərəfdaşlığı möhkəmləndirəcəyini vurğulayıb.",
+"Dövlət başçısı qeyd edib: “Bu sammitdə böyük uğur qazandıq və Florida ştatının gözəl Doral şəhərində tarixi bir G20 görüşünü başa vurduq. Bu, gözəl bir yerdir. G20 ölkələri dünya ÜDM-sinin 85%-ni təşkil edir. Dünya əhalisinin təxminən üçdə ikisi bu ölkələrin payına düşür. Bu ilki sammit indiyə qədər ən böyük sammitlərdən biri idi. Ən böyük və ən nüfuzlu 20 ölkədən əlavə, 16 müşahidəçi və qonaq var idi”."
+]
+},
+"6c0f71c1d7149af1": {
+"v": 2,
+"t": "Tramp Rusiya və Ukrayna arasında razılaşma üçün əsas şərti açıqlayıb",
+"s": "ABŞ Prezidenti Donald Tramp Rusiya və Ukrayna arasında razılaşmanın əldə olunması üçün hər iki tərəfin iştirakının vacib olduğunu bildirib.",
+"b": []
+},
+"bf822dea36365f05": {
+"v": 2,
+"t": "Quzanlıda istifadəsiz qalmış binada yanğın baş verib",
+"s": "Ağdam rayonunun Quzanlı qəsəbəsində əvvəllər məktəb kimi istifadə olunmuş tikilidə yanğın qeydə alınıb.",
+"b": [
+"Yanğın keçmişdə məktəb olan, daha sonra məcburi köçkünlərin məskunlaşdığı və son illərdə istifadəsiz qalan binada baş verib. Əraziyə Fövqəladə Hallar Nazirliyinin Ağdam Yanğından Mühafizə Xidmətinin canlı qüvvəsi və texnikası cəlb edilib.",
+"Alovun yayılmasının qarşısı yanğınsöndürənlər tərəfindən alınıb və o, qısa müddətdə söndürülüb.",
+"İlkin məlumatlara görə, ümumi sahəsi 300 kvadratmetr olan binanın 70 kvadratmetrlik tavan hissəsi yanıb, 230 kvadratmetr ərazi isə mühafizə olunub. Faktla bağlı araşdırmalar aparılır."
+]
+},
+"1804362bd2f13069": {
+"v": 2,
+"t": "Donald Tramp Bəyannamənin ticarət sazişlərindən daha əhəmiyyətli olduğunu vurğulayıb",
+"s": "ABŞ rəhbəri \"Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu haqqında Razılaşmalar Bəyannaməsi\"ni imzaladıqları bütün ticarət sazişlərindən daha vacib hesab etdiyini qeyd edib.",
+"b": []
+},
+"765eb91d97216168": {
+"v": 2,
+"t": "Saturnun peykində həyat üçün vacib maddə müəyyən edilib",
+"s": "Astronomlar Saturnun ən böyük peyki olan Titanda ilk dəfə metanimin birləşməsini aşkar ediblər. Bu maddənin yaşam üçün vacib molekulların yaranmasında rolu ola bilər.",
+"b": []
+},
+"f143df0328d0230a": {
+"v": 2,
+"t": "ABŞ prezidenti: \"Tramp marşrutu\" dünyanın ən iri ticarət layihələrindən birinə çevrilə bilər",
+"s": "Tramp marşrutu\" Asiya ilə Avropanı əlaqələndirəcək və qlobal miqyasda ən böyük ticarət layihələrindən biri ola bilər.",
+"b": []
+},
+"c7f8adfd2e6647c4": {
+"v": 2,
+"t": "98 yaşlı Britaniya sakini Ginnesin Rekordlar Kitabına düşüb",
+"s": "Böyük Britaniya sakini Bill Kober ardıcıl 25 dəfə \"jim\" etməklə Ginnesin Rekordlar Kitabına adını yazdırıb.",
+"b": []
+},
+"d51cd27a0fa02333": {
+"v": 2,
+"t": "Bəsrə limanı yaxınlığında neft tankerinə PUA hücumu olunub",
+"s": "İraqın Bəsrə limanı yaxınlığında gözləmə zonasında yerləşən xarici neft tankerinə pilotsuz uçuş aparatları ilə zərbə endirilib və nəticədə gəmi zədələnib.",
+"b": [
+"İraqın Bəsrə limanı yaxınlığındakı gözləmə sahəsində dayanan xarici neft tankerinə pilotsuz uçuş aparatları vasitəsilə hücum təşkil edilib. Hadisə nəticəsində gəmiyə ziyan dəydiyi bildirilir.",
+"Təhlükəsizlik qüvvələrinin mətbuat mərkəzinin rəhbəri general Səad Maan bildirib ki, insident zamanı yaralanan olmayıb, qəlpələrin düşməsi səbəbindən gəminin yalnız ön hissəsi zədələnib. Hücuma məruz qalan tankerin Karib hövzəsindəki ölkələrdən birində qeydiyyatda olduğu qeyd edilib.",
+"İraq rəsmiləri təhlükə siqnalı aldıqdan sonra gəmiyə və onun heyətinə lazımi köməklik göstəriblər. Hazırda hadisənin bütün təfərrüatlarının müəyyənləşdirilməsi məqsədilə araşdırma aparılır."
+]
+},
+"c2c69187eaaab81b": {
+"v": 2,
+"t": "ABŞ prezidenti: Münaqişə həll edilməsəydi, \"Tramp marşrutu\"nun gerçəkləşməsi mümkün olmazdı",
+"s": "ABŞ dövlət başçısı bildirib ki, Azərbaycanla Ermənistan arasında münaqişə həll olunmasaydı, \"Tramp marşrutu\" layihəsini reallaşdırmaq mümkün deyildi.",
+"b": []
+},
+"3fec7a902ca0b71b": {
+"v": 2,
+"t": "Çində süni intellektdən istifadə edən müştərinin təzyiqi vəkilin ölümünə səbəb olub",
+"s": "Çində müştərinin süni intellektin yardımı ilə hüquqşünası aramsız təzyiq altında saxlaması faciə ilə nəticələnib. 48 yaşlı vəkil son söhbətdən sonra beyinə qan sızması nəticəsində vəfat edib.",
+"b": [
+"Çində bir müştərinin süni intellektin köməyi ilə hüquqi yardım göstərən vəkili davamlı təzyiq altında saxlaması faciəyə gətirib çıxarıb. Hüquqşünas bu təzyiqlərin ardından dünyasını dəyişib.",
+"Məlumata görə, 48 yaşlı vəkil müştərisi ilə keçirdiyi sonuncu danışıqdan dərhal sonra huşunu itirib. Onun beyinə qan sızaraq həyatını itirdiyi müəyyən edilib."
+]
+},
+"156ac814d76b6ddc": {
+"v": 2,
+"t": "Mayamidə Azərbaycan və Qazaxıstan arasında Anlaşma Memorandumu imzalanıb",
+"s": "Dekabrın 15-də Mayamidə Azərbaycanın rəqəmsal inkişaf və nəqliyyat naziri Rəşad Nəbiyevlə Qazaxıstan Baş nazirinin müavini – nəqliyyat naziri Asel Janasova arasında Zəngəzur dəhlizi üzrə sənəd imzalanıb.",
+"b": [
+"Dekabrın 15-də ABŞ-nin Mayami şəhərində Azərbaycanın rəqəmsal inkişaf və nəqliyyat naziri Rəşad Nəbiyev ilə Qazaxıstanın Baş nazirinin müavini – nəqliyyat naziri Asel Janasova arasında Zəngəzur dəhlizi üzrə infrastruktur layihələrinin icrasında əməkdaşlığa dair Anlaşma Memorandumu imzalanıb.",
+"Sənəd Zəngəzur dəhlizi çərçivəsində, xüsusən Naxçıvan Muxtar Respublikasının dəmir yolu infrastrukturunun inşası, bərpası və modernləşdirilməsi işlərində Qazaxıstan şirkətlərinin və investorlarının iştirak imkanlarını nəzərdə tutur. Memorandum həmçinin sərmayələrin cəlbi və tranzit yükdaşımaların həcminin artırılması üzrə birgə fəaliyyəti əhatə edir.",
+"Bu sənədin reallaşdırılması regional nəqliyyat əlaqələrinin inkişafına, Avropa ilə Asiya arasında tranzit imkanlarının genişlənməsinə, eləcə də Azərbaycan və Qazaxıstan arasında strateji tərəfdaşlığın möhkəmlənməsinə xidmət edəcək."
+]
+},
+"f66cf086728f09a8": {
+"v": 2,
+"t": "Donald Tramp: Mayamidəki G20 Sammiti tarixi uğurla başa çatıb",
+"s": "ABŞ lideri Florida ştatının Doral şəhərində təşkil edilən G20 Sammitinin tarixi bir müvəffəqiyyətlə yekunlaşdığını bəyan edib.",
+"b": []
+},
+"ececfbd85ceddbc5": {
+"v": 2,
+"t": "Volodimir Zelenski prezident postundan getməyə hazır olduğunu bildirib",
+"s": "Ukrayna Prezidenti Volodimir Zelenski Rusiya müharibəni dayandırmağa razılıq verəcəyi təqdirdə vəzifəsindən getməyə və növbəti seçkiyə namizədliyini verməməyə hazır olduğunu açıqlayıb.",
+"b": []
+},
+"35674b65c751513a": {
+"v": 2,
+"t": "Danimarka Ukraynaya 706 milyon dollar dəyərində hərbi yardım ayırır",
+"s": "Danimarka hökuməti Ukraynaya 4,9 milyard kron (706 milyon dollar) həcmində yeni hərbi dəstək paketinin verilməsini parlamentin Xarici Siyasət Şurası ilə müzakirə edib.",
+"b": [
+"Məsələ ilə bağlı Danimarkanın Müdafiə Nazirliyi tərəfindən rəsmi açıqlama verilib. Qeyd olunub ki, ölkənin müdafiə naziri Jeppe Brus bir qədər əvvəl Kiyevə hərtərəfli yardım göstərilməsini müzakirə etmək üçün Ukraynaya səfər edib.",
+"Bu dəstək paketi ilə biz xüsusilə ciddi təzyiq altında olan Ukraynanın hava hücumundan müdafiə sistemini gücləndirməyi hədəfləyirik. Ukraynanın Rusiya reaktiv mühərrikli PUA-larını məhv etmək üçün daha təsirli vasitələrə ehtiyacı var\", - deyə nazir vurğulayıb."
+]
+},
+"8005cc130d139c46": {
+"v": 2,
+"t": "Barselona\" İspaniya Kubokunda növbəti mərhələyə yüksəlib",
+"s": "İspaniya Kubokunun dördüncü turunda səfər oyununa çıxan \"Barselona\" \"Real Saraqosa\" üzərində 3:0 hesabı ilə inamlı qələbə qazanıb.",
+"b": []
+},
+"1469ee709938b9be": {
+"v": 2,
+"t": "Mançester Siti\" İngiltərə Liqa Kubokunun yarımfinalına adlayıb",
+"s": "İngiltərə Liqa Kubokunun 2026/2027 mövsümünün 1/4 final qarşılaşmasında \"Mançester Siti\" rəqibi \"Bredford Siti\"ni 5:0 hesabı ilə məğlub edib.",
+"b": []
+},
+"6f37050c793d6085": {
+"v": 2,
+"t": "Murad Adıgözəlzadə bu gün II Fəxri xiyabanda dəfn ediləcək",
+"s": "Dünən dünyasını dəyişən Xalq artisti, tanınmış pianoçu və pedaqoq Murad Adıgözəlzadə II Fəxri xiyabanda torpağa tapşırılacaq.",
+"b": [
+"Mərhumla vida mərasimi 16 dekabr tarixində saat 12:00-dan 13:00-dək Müslüm Maqomayev adına Azərbaycan Dövlət Akademik Filarmoniyasında təşkil olunacaq."
+]
+},
+"74feca49b1cf20e1": {
+"v": 2,
+"t": "Ağ Ev TRIPP razılaşmaları bəyannaməsinin imzalanmasından paylaşım edib",
+"s": "Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu haqqında Razılaşmalar Bəyannaməsi\" regionun daha böyük iqtisadi potensialının ortaya çıxarılmasına və sülhün gücləndirilməsinə zəmin yaradacaq.",
+"b": []
+},
+"c06449222f396a66": {
+"v": 2,
+"t": "Kür çayında suyun səviyyəsi qalxıb, Zərdabda fəsadlar yaranıb",
+"s": "Kür çayında suyun səviyyəsinin yüksəlməsi Zərdab rayonunda müəyyən fəsadlara gətirib çıxarıb.",
+"b": []
+},
+"3b4dbe734d841da8": {
+"v": 2,
+"t": "Serbiyada zavoddakı partlayışların iki ehtimal olunan səbəbi açıqlanıb",
+"s": "Serbiyanın \"Prva iskra\" zavodunun rəhbəri Stanoe Bioçanin bir neçə gün əvvəl müəssisədə baş verən partlayışlara ildırım düşməsinin və ya təxribatın səbəb ola biləcəyini qeyd edib.",
+"b": []
+},
+"004ae32f14563a77": {
+"v": 2,
+"t": "UNEC əməkdaşlarına 500 manat məbləğində bayram mükafatı veriləcək",
+"s": "Azərbaycan Dövlət İqtisad Universitetinin akademik və inzibati heyəti Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il münasibətilə pul mükafatı alacaq.",
+"b": [
+"Dövlət İqtisad Universitetinin (UNEC) rektoru Ədalət Muradov bayramlar ərəfəsində ali təhsil ocağının kollektivinə maliyyə dəstəyi göstərilməsi üçün müvafiq əmr imzalayıb.",
+"İmzalanan sənədə əsasən, universitetin bütün akademik və inzibati heyətinə 500 manat məbləğində pul mükafatı təqdim ediləcək. Vəsait Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il münasibətilə ayrılıb.",
+"Ali məktəbin İctimaiyyətlə əlaqələr şöbəsinin müdiri Elnarə Məmmədova bildirib ki, hər il bayramlar öncəsi kollektivin sosial rifahını dəstəkləmək məqsədilə həyata keçirilən bu addım universitetdə artıq ənənə halını alıb."
+]
+},
+"1971b419027491d6": {
+"v": 2,
+"t": "Gökhan Aybulus Murad Adıgözəlzadənin vəfatı ilə bağlı paylaşım edib",
+"s": "Türkiyəli pianoçu Gökhan Aybulus Xalq artisti Murad Adıgözəlzadənin dünyasını dəyişməsi ilə bağlı paylaşım edib.",
+"b": []
+},
+"cf1eebc7a359bc1b": {
+"v": 2,
+"t": "Kiyev və ətraf ərazilər ballistik raket atəşinə tutulub",
+"s": "Dekabrın 15-də axşam saatlarında Ukraynanın paytaxtı Kiyev və ətraf bölgələrə ballistik raketlərlə zərbələr endirilib.",
+"b": [
+"Dekabrın 15-i axşam saatlarında Kiyev şəhəri və ətraf ərazilər ballistik raketlərlə atəşə tutulub, şəhərdə güclü partlayış sesləri eşidilib. Hazırda regionsa hava həyəcanı davam edir.",
+"Yerli monitorinq qruplarının məlumatına görə, hücum zamanı 6-7 ballistik raketdən istifadə olunub. Zərbələrin əsasən logistika, enerji və körpü infrastrukturu obyektlərinə yönəldildiyi bildirilir.",
+"Hava hücumu nəticəsində dağıntılar qeydə alınıb. Kiyev şəhərinin meri Vitali Kliçko sakinlərə təhlükəsizlik üçün sığınacaqlarda qalmağı tövsiyə edib."
+]
+},
+"937515e86259b89d": {
+"v": 2,
+"t": "Kiyevə ballistik raket zərbəsi endirilib: 5 nəfər həlak olub",
+"s": "Rusiya ordusunun Kiyevin Obolon rayonuna endirdiyi ballistik zərbə nəticəsində 5 nəfər həyatını itirib, 7 nəfər yaralanıb.",
+"b": [
+"Kiyev şəhərinin meri Vitali Kliçko Rusiya Silahlı Qüvvələrinin Obolon rayonuna ballistik raketlə hücum etdiyini açıqlayıb. Hadisə nəticəsində 5 nəfər ölüb, 7 nəfər isə müxtəlif xəsarətlər alıb.",
+"Ukrayna Fövqəladə Hallar üzrə Dövlət Xidmətinin məlumatına əsasən, zərbə nəticəsində ictimai nəqliyyat dayanacağı və iki avtomobil yanıb, yaxınlıqdakı binanın fasadı və şüşələri zədələnib.",
+"Podol rayonunda isə qeyri-yaşayış binasında yanğın baş verib, inzibati tikili və istilik xətti zədələnərək isti su sızmasına səbəb olub. Kritik infrastrukturun zədələnməsi ilə bağlı Obolon və Podol rayonlarında istilik təchizatında kəsintilər yarana bilər."
+]
+},
+"aacea25da6af01a1": {
+"v": 2,
+"t": "Dünyanın ən yaşlı insanlarının yeni siyahısı açıqlanıb",
+"s": "117 yaşlı britaniyalı Etel Keyteremin vəfatından sonra planetin ən yaşlı sakini ünvanı amerikalı Naomi Uaythede keçib.",
+"b": [
+"Uzunömürlülərin öyrənilməsi üzrə beynəlxalq təşkilatın məlumatına görə, 117 yaşlı Britaniya vətəndaşı Etel Keyteremin ölümündən sonra dünyanın ən yaşlı insanları siyahısı yenilənib.",
+"Hazırda planetin ən yaşlı sakinləri siyahısına amerikalı Naomi Uaythed, italiyalı Luçiya Laura Sancenito və braziliyalı Yolanda Beltran de Azevedo başçılıq edirlər."
+]
+},
+"79c989deb00d1fa5": {
+"v": 2,
+"t": "İsrailin yeni Baş naziri gələn həftə ABŞ-yə səfər edəcək",
+"s": "ABŞ Prezidenti Donald Tramp İsrailin yeni Baş nazirinin gələn həftə Birləşmiş Ştatlara səfər edəcəyini bəyan edib.",
+"b": [
+"ABŞ Prezidenti Donald Tramp G20 Sammiti çərçivəsində keçirilən imzalama mərasimində jurnalistlərin suallarını cavablandırarkən İsrailin yeni Baş nazirinin gələn həftə ABŞ-yə gələcəyini bildirib.",
+"Donald Tramp İsrailin yeni hökumət başçısı ilə bir neçə dəfə həmsöhbət olduğunu və onunla yaxşı münasibətlər qurduğunu qeyd edib.",
+"Ağ Ev rəhbəri həmçinin İsrailin əvvəlki və yeni Baş nazirlərinin İranla bağlı mövqelərində fərq olmadığını, yeni hökumət başçısının da İranın nüvə silahı əldə etməsinə imkan verməyəcəyini vurğulayıb."
+]
+},
+"25ee1f7488bb1467": {
+"v": 2,
+"t": "İlham Əliyev Mayamidə G20 Sammitinin plenar sessiyasında çıxış edib",
+"s": "Prezident İlham Əliyev dekabrın 15-də Mayamidə keçirilən G20 Sammitində \"Enerji zənginliyi\" və \"İnnovasiya\" plenar sessiyalarında, habelə tədbirin bağlanışında iştirak edib.",
+"b": []
+},
+"d30e3554d555389c": {
+"v": 2,
+"t": "Rəcəb Tayyib Ərdoğan İlham Əliyevə minnətdarlığını bildirib",
+"s": "Türkiyə Prezidenti Mayamidə \"Tramp Marşrutu\" ilə bağlı bəyannamənin imzalanmasını tarixi hadisə adlandıraraq, Azərbaycan Prezidentinə təşəkkür edib.",
+"b": []
+},
+"970ea29f390067ff": {
+"v": 2,
+"t": "Hikmət Hacıyev: Azərbaycanın bəyannaməyə dəstək verməsindən məmnunuq",
+"s": "Prezidentin köməkçisi Hikmət Hacıyev ölkəmizin \"Doral Bəyannaməsi\"nə qoşulması ilə bağlı fikirlərini bölüşüb.",
+"b": []
+},
+"e2653517327b6708": {
+"v": 2,
+"t": "Stiv Uitkoff \"Tramp marşrutu\" üzrə razılaşmaları tarixi addım adlandırıb",
+"s": "ABŞ Prezidentinin xüsusi nümayəndəsi TRIPP layihəsinin Amerika şirkətləri üçün böyük iqtisadi imkanlar yaradacağını bildirib.",
+"b": [
+"Tramp marşrutu\" (TRIPP) üzrə əldə olunan razılaşmalar Amerika şirkətləri üçün milyardlarla dollar dəyərində yeni perspektivlər vəd edir. Bu barədə ABŞ Prezidentinin xüsusi nümayəndəsi Stiv Uitkoff sosial şəbəkə hesabında paylaşım edib.",
+"O, bu sənədlərin imzalanmasını Cənubi Qafqazda sülhün, sabitliyin və rifahın möhkəmləndirilməsi yolunda tarixi bir mərhələ kimi qiymətləndirib. Uitkoff bu uğuru Donald Trampın liderliyi və sülhə sadiqliyi ilə əlaqələndirib.",
+"Xüsusi nümayəndə həmçinin qeyd edib ki, TRIPP layihəsinin daha da inkişaf etdirilməsi regionda və onun hüdudlarından kənarda geniş imkanların reallaşmasına şərait yaradacaq."
+]
+},
+"da4cb6d341ffc334": {
+"v": 2,
+"t": "Barselona\" klubunun avtobusuna azarkeşlər hücum edib",
+"s": "İspaniya Kuboku çərçivəsində \"Saraqosa\" ilə qarşılaşma ərəfəsində kataloniyalıların avtobusu hücuma məruz qalıb.",
+"b": []
+},
+"dab77c01768d7b98": {
+"v": 2,
+"t": "Bakıda qonşusunu qətlə yetirən şəxs 15 il müddətinə azadlıqdan məhrum edilib",
+"s": "Paytaxtda qonşusunu bıçaqlayaraq öldürməkdə təqsirli bilinən Mahmud Əliyevin məhkəmə prosesi başa çatıb.",
+"b": [
+"Bakı Ağır Cinayətlər Məhkəməsində qonşusunu qətlə yetirməkdə ittiham olunan Mahmud Əliyevin işi üzrə hökm oxunub. Hakim Roman Ələkbərlinin sədrliyi ilə keçirilən iclasda prokurorun 17 il həbs tələbinə baxmayaraq, məhkəmə onu 15 il müddətinə azadlıqdan məhrum edib.",
+"Hadisə 2026-cı ilin iyul ayında Nəsimi rayonunda baş verib. 34 yaşlı M.Əliyev mübahisə zamanı 44 yaşlı qonşusu Rüfət Quliyevi bıçaqlayaraq qətlə yetirib. İstintaq materiallarına görə, münaqişəyə R.Quliyevin nalayiq ifadələr işlətməsi səbəb olub.",
+"Faktla bağlı cinayət işi açılıb və M.Əliyevə qarşı qəsdən adam öldürmə maddəsi ilə ittiham irəli sürülüb."
+]
+},
+"50642ad8db38066f": {
+"v": 2,
+"t": "Mayamidə keçirilən G20 Liderlər Sammiti yekunlaşıb",
+"s": "ABŞ-nin Florida ştatında baş tutan toplantının sonunda \"Doral Bəyannaməsi\" qəbul edilib və sədrlik Böyük Britaniyaya keçib.",
+"b": [
+"Mayami şəhərində keçirilən G20 sammitinin yekun iclasında ABŞ Prezidenti Donald Tramp \"Doral Bəyannaməsi\"nin hazırlandığını elan edib. Sənəddə özəl sektorun rolu, dövlət tənzimləməsinin azaldılması və iqtisadi artımı stimullaşdıran siyasətin əhəmiyyəti qeyd olunub.",
+"Bəyannamədə həmçinin kritik minerallara çıxışın artırılması və dövlətlərin süni superintellekt sahəsində öz potensiallarını müəyyən etmək hüququ vurğulanıb. Sammitin sonunda təşkilata sədrlik ABŞ-dan Böyük Britaniyaya ötürülüb.",
+"Tədbir çərçivəsində Azərbaycan, ABŞ, Türkiyə, Ermənistan, Qazaxıstan və Özbəkistan liderləri \"Tramp Marşrutu\" (TRIPP) haqqında bəyannamə imzalayıblar. Britaniyanın Baş naziri Endi Börnhem isə növbəti sammitin 2027-ci ildə ölkəsində keçiriləcəyini bildirib."
+]
+},
+"b2e8d4524c44d192": {
+"v": 2,
+"t": "Mayamidə G20 sammiti yekunlaşıb",
+"s": "ABŞ-da keçirilən G20 Liderlər Sammiti başa çatıb və təşkilata sədrlik Böyük Britaniyaya keçib.",
+"b": []
+},
+"e33572f4c53245dc": {
+"v": 2,
+"t": "Ağdamda istifadəsiz qalan tikilidə yanğın baş verib",
+"s": "Ağdam rayonunun Quzanlı qəsəbəsində əvvəllər məktəb binası kimi istifadə olunan tikilidə yanğın qeydə alınıb.",
+"b": [
+"Ağdam rayonunun Quzanlı qəsəbəsində yanğın hadisəsi baş verib. Alov əvvəllər məktəb binası olan, bir müddət məcburi köçkünlərin yaşadığı, hazırda isə istifadəsiz qalan tikilidə qeydə alınıb.",
+"Hadisə yerinə dərhal Fövqəladə Hallar Nazirliyinin Ağdam Rayon Yanğından Mühafizə Hissəsinin qüvvələri və texnikası cəlb edilib. Yanğınsöndürənlərin müdaxiləsi sayəsində yanğının genişlənməsinin qarşısı alınıb və alov qısa zamanda söndürülüb.",
+"İlkin məlumatlara görə, ümumi sahəsi 300 kvadratmetr olan binanın 70 kvadratmetrlik tavan hissəsi yanıb. Tikilinin qalan 230 kvadratmetrlik sahəsi isə yanğından qorunub."
+]
+},
+"0f65d1bd622a2bc1": {
+"v": 2,
+"t": "SEPAH ABŞ-a məxsus daha bir pilotsuz kateri ələ keçirdiyini bəyan edib",
+"s": "İranın İslam İnqilabı Keşikçiləri Korpusu (SEPAH) Hörmüz boğazında ABŞ ordusuna məxsus pilotsuz kateri vurduğunu və ələ keçirdiyini bildirib.",
+"b": [
+"Bu gün səhər saatlarında Hörmüz boğazında ABŞ Silahlı Qüvvələrinə aid 307 bort nömrəli, “Corsair” tipli pilotsuz katerə zərbə endirilib. Nəticədə aparatın gövdəsi, radar stansiyası və kameraları ələ keçirilib.",
+"İran tərəfinin məlumatına görə, ABŞ aviasiyası hazırda boğazın cənubunda həmin kateri axtarır. İddia olunur ki, ABŞ Hərbi Dəniz Qüvvələri bu texnikadan Tehranın icazə vermədiyi marşrutla hərəkət edən gəmiləri müşayiət etmək üçün istifadə edib.",
+"Xatırladaq ki, dekabrın 5-də SEPAH tərəfindən ABŞ-a məxsus, dəyəri 1,5 milyon dollardan çox olan daha bir “Corsair” pilotsuz katerinin ələ keçirildiyi açıqlanmışdı."
+]
+},
+"c6ec2c3d3ab7976a": {
+"v": 2,
+"t": "Hikmət Hacıyev: \"Tramp Marşrutu\" Avropa və Asiyanı birləşdirəcək",
+"s": "Azərbaycan Prezidentinin köməkçisi Hikmət Hacıyev G20 Sammitində imzalanan \"Tramp Marşrutu\" (TRIPP) üzrə razılaşmaların əhəmiyyətini vurğulayıb.",
+"b": [
+"Prezidentin köməkçisi Hikmət Hacıyev bildirib ki, G20 Sammiti çərçivəsində imzalanan \"Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu haqqında Razılaşmalar Bəyannaməsi\" Avropa ilə Asiya arasında nəqliyyat əlaqələrinin inkişafında yeni mərhələdir.",
+"Tarix gözlərimiz önündə yazılır!\" deyən H.Hacıyev qeyd edib ki, bu layihə yeni Avrasiya nəqliyyat dəhlizi vasitəsilə iki qitəni birləşdirəcək.",
+"O, layihənin potensialını Süveyş və Panama kanalları ilə müqayisə edərək, yeni quru marşrutunun bütün Avrasiya məkanında nəqliyyat bağlantısını, əməkdaşlığı və inkişafı köklü şəkildə dəyişəcəyini vurğulayıb."
+]
+},
+"3890e063cdc03f3c": {
+"v": 2,
+"t": "Nikol Paşinyan: TRIPP layihəsi qlobal xarakter alır",
+"s": "Ermənistanın Baş naziri Nikol Paşinyan \"Tramp Marşrutu\"nun regional səviyyədən qlobal layihəyə çevrildiyini bəyan edib.",
+"b": [
+"G20 Sammitində çıxış edən Nikol Paşinyan bildirib ki, Ermənistan müstəqillik qazandıqdan sonra bir çox regional və qlobal layihələrdən kənarda qalsa da, hazırda TRIPP layihəsinin həm iştirakçısı, həm də təsisçi üzvüdür.",
+"Baş nazir bu genişmiqyaslı infrastruktur layihəsini ABŞ Prezidenti Donald Trampın liderliyi və səyləri nəticəsində əldə edilən mühüm tarixi nailiyyət kimi qiymətləndirib."
+]
+},
+"27920e7bd688405d": {
+"v": 2,
+"t": "Mixeil Kavelaşvili Rusiya ilə dialoqun bərpasını müsbət qiymətləndirib",
+"s": "Gürcüstan prezidenti Mixeil Kavelaşvili Rusiya ilə aparılan ticari-iqtisadi və humanitar danışıqların ölkənin milli maraqlarına uyğun olduğunu bildirib.",
+"b": [
+"Prezident Mixeil Kavelaşvili müsahibəsində qeyd edib ki, Rusiya ilə ticari münasibətlərin qorunub saxlanılması Gürcüstan üçün əhəmiyyətlidir. O, aparılan dialoqu müsbət hal kimi xarakterizə edib.",
+"Bununla belə, dövlət başçısı Tbilisinin siyasi mövqeyinin dəyişməz qaldığını və ölkənin ərazi bütövlüyünün yalnız dinc yollarla bərpa edilməsinin tərəfdarı olduqlarını vurğulayıb.",
+"Qeyd edək ki, Gürcüstan və Rusiya arasında birbaşa dialoq bu ilin noyabrın 19-da Minskdə keçirilən görüşlə bərpa edilib. Həmin vaxt Gürcüstan Baş nazirinin xüsusi nümayəndəsi Giorgi Zurabaşvili ilə Rusiyanın xarici işlər nazirinin müavini Mixail Qaluzin bir araya gəliblər."
+]
+},
+"858135a3b935dbae": {
+"v": 2,
+"t": "İlham Əliyev: Azərbaycanın ABŞ-dakı qaz yataqlarına investisiyaları 1,7 milyard dolları keçib",
+"s": "Prezident İlham Əliyev Azərbaycanın ABŞ iqtisadiyyatına, xüsusilə Texas və Luizianadakı qaz yataqlarına yatırdığı investisiyaların həcmini açıqlayıb.",
+"b": [
+"G20 Sammiti çərçivəsində keçirilən sessiyada çıxış edən dövlət başçısı İlham Əliyev bildirib ki, Azərbaycan son vaxtlar ABŞ iqtisadiyyatına investisiya qoymağa başlayıb.",
+"Prezidentin sözlərinə görə, Texas və Luiziana ştatlarında bir neçə qaz yatağı alınıb. Bu layihələrə yatırılan vəsaitin ümumi həcmi artıq 1,7 milyard dolları ötüb.",
+"Bu, yalnız başlanğıcdır\", - deyə Azərbaycan Prezidenti investisiya fəaliyyətinin davam edəcəyinə işarə edib."
+]
+},
+"151b16a906535127": {
+"v": 2,
+"t": "İki milyon amerikalı uşağa \"SpaceX\" səhmləri hədiyyə edilib",
+"s": "SpaceX\" şirkətinin rəhbər şəxslərindən olan Qvin Şotvell və həyat yoldaşı Robert uşaqların investisiya hesablarına ümumi dəyəri 290 milyon dollar olan səhmlər köçürüblər.",
+"b": []
+},
+"4deb725303734ea3": {
+"v": 2,
+"t": "Donald Tramp: Türkiyə ilə S-400 məsələsi həllini tapıb",
+"s": "ABŞ Prezidenti Donald Tramp Türkiyənin S-400 hava hücumundan müdafiə sistemləri ilə bağlı problemin Rəcəb Tayyib Ərdoğan tərəfindən həll edildiyini bildirib.",
+"b": [
+"ABŞ Prezidenti bu barədə G20 Sammiti çərçivəsində keçirilən rəsmi mərasimdə jurnalistlərin suallarını cavablandırarkən məlumat verib.",
+"Türkiyəyə qırıcı təyyarələrin göndərilməsi və S-400 sistemləri ilə bağlı suala cavab verən Tramp məsələnin artıq qaydasına düşdüyünü vurğulayıb.",
+"Dövlət başçısı həmçinin Türkiyənin NATO üzvü olduğunu xatırladaraq, bu ölkənin dünyanın ən güclü ordularından birinə sahib olduğunu qeyd edib."
+]
+},
+"f2ef3c024825ce85": {
+"v": 2,
+"t": "Rəcəb Tayyib Ərdoğan \"Tramp marşrutu\"na görə ABŞ Prezidentinə təşəkkür edib",
+"s": "Türkiyə Prezidenti G20 Sammitində çıxışı zamanı \"Tramp marşrutu\" təşəbbüsünün əhəmiyyətini vurğulayaraq amerikalı həmkarına minnətdarlığını bildirib.",
+"b": [
+"Ərdoğan bu fikirləri sammitin \"Enerji zənginliyi\" mövzusuna həsr olunmuş sessiyasında səsləndirib. O, qlobal iqtisadiyyatın mürəkkəb dövründə enerjinin strateji rolunu qeyd edib.",
+"Türkiyə lideri imzalanmış yeni bəyannamənin vacibliyinə toxunaraq, bu təşəbbüsdə göstərdiyi liderlik fəaliyyətinə görə Donald Trampa xüsusi təşəkkür edib."
+]
+},
+"903ff33246efff0b": {
+"v": 2,
+"t": "Ərdoğan: Yaxın Şərqdə sabitlik qlobal enerji təhlükəsizliyini gücləndirə bilər",
+"s": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan enerji resurslarının yeni infrastruktur vasitəsilə bazarlara çatdırılmasının mühüm əhəmiyyət kəsb etdiyini bildirib.",
+"b": [
+"G20 Sammitində çıxış edən Ərdoğan Yaxın Şərq resurslarının alternativ marşrutlarla daşınması məsələsinə toxunub. O, Donald Trampın bu istiqamətdəki vizyonunu əsaslandırılmış yanaşma kimi dəyərləndirib.",
+"Türkiyənin coğrafi üstünlüklərindən danışan dövlət başçısı ölkənin enerji infrastrukturunu regional istehsal xətləri ilə birləşdirmək üçün uzun illərdir çalışdıqlarını vurğulayıb.",
+"Prezident həmçinin qeyd edib ki, regionda sülhün bərqərar olması dünya enerji təhlükəsizliyinə müsbət təsir göstərəcək. O, bütün ölkələri bu sülh səylərini dəstəkləməyə çağırıb."
+]
+},
+"05ad067b96790c66": {
+"v": 2,
+"t": "Mixeil Kavelaşvili: Gürcüstanın Azərbaycan və digər qonşuları ilə əla münasibətləri var",
+"s": "Gürcüstan Prezidenti Mixeil Kavelaşvili ölkəsinin qonşu dövlətlər və Mərkəzi Asiya ölkələri ilə strateji tərəfdaşlıq əlaqələrini yüksək qiymətləndirib.",
+"b": [
+"Prezident yerli kanala müsahibəsində Gürcüstanın təcrid olunmadığını, Azərbaycan, Ermənistan və Türkiyə ilə münasibətlərin əla səviyyədə olduğunu bildirib. O, bu ölkələrlə qarşılıqlı anlaşma və iqtisadi əməkdaşlığın mövcudluğunu vurğulayıb.",
+"ABŞ ilə əlaqələrə toxunan Kavelaşvili Gürcüstanın milli maraqlar çərçivəsində hər kəs üçün açıq olduğunu qeyd edib. O, ölkəsinin siyasətinin şəffaf və praqmatik olduğunu diqqətə çatdırıb.",
+"Dövlət başçısı əlavə edib ki, Gürcüstan tərəfi öz üzərinə düşənləri yerinə yetirir və münasibətlərin gələcəyi üçün cavab addımını ABŞ atmalıdır."
+]
+},
+"062826da27857364": {
+"v": 2,
+"t": "SİPER Ürün-2\" sistemi ilk şaquli atış sınağını uğurla tamamlayıb",
+"s": "Türkiyənin yerli istehsalı olan \"SİPER Ürün-2\" hava və raketdən müdafiə sistemi monoblok konstruksiyası ilə həyata keçirdiyi ilk sınaq zamanı hədəfi məhv edib.",
+"b": []
+},
+"af0d060bdb38e1c6": {
+"v": 2,
+"t": "Bakıda 200-ə yaxın qəzalı bina mərhələli şəkildə söküləcək",
+"s": "Paytaxtda istismar müddəti bitmiş binaların sökülməsi nəzərdə tutulur. İlkin mərhələdə Sabunçu, Binəqədi, Suraxanı və Səbail rayonlarındakı tikililər plana daxil edilib.",
+"b": [
+"Ekspert Vüqar Orucun bildirdiyinə görə, sökülən mənzillər üçün kompensasiya bazar dəyəri əsasında hesablanır. Məbləğ təyin edilərkən mənzilin orta təmirli vəziyyəti və ümumi sahəsi əsas götürülür.",
+"2024-cü il üçün nəzərdə tutulan plana əsasən, 200-ə yaxın binanın sökülməsi gözlənilir. Bunlardan 150-si Sabunçu, Binəqədi və Suraxanı rayonlarının, 15-i isə Səbail rayonunun payına düşür.",
+"Qeyd olunub ki, proses yalnız qəzalı və istifadə müddəti başa çatmış binalara şamil edilir. Analoji işlərin Sumqayıt, Gəncə, Masallı və Naxçıvanda da həyata keçirilməsi planlaşdırılır."
+]
+},
+"e12abe985a23a8af": {
+"v": 2,
+"t": "Lionel Messi ardıcıl üçüncü dəfə MLS-in ən dəyərli futbolçusu seçilib",
+"s": "İnter Mayami\"nin hücumçusu Lionel Messi 2026-cı ildə MLS-in ən yaxşı oyunçusu mükafatına layiq görülərək tarixi uğura imza atıb.",
+"b": [
+"Argentinalı hücumçu bu nüfuzlu mükafatı ardıcıl üç dəfə qazanan ilk futbolçu kimi tarixə düşüb.",
+"Məlumata görə, Messi 2026-cı il mövsümü ərzində meydana çıxdığı 33 matçda 26 qol vurub və 13 məhsuldar ötürmə ilə yadda qalıb."
+]
+},
+"6c78c646f8875e44": {
+"v": 2,
+"t": "Azərbaycanın enerji diplomatiyası: Bakıdan Mayamiyə qlobal təhlükəsizlik rolu",
+"s": "Prezident İlham Əliyev G20 Sammitində Azərbaycanın enerji siyasətinin qlobal miqyasını və ölkənin beynəlxalq enerji bazarındakı strateji mövqeyini diqqətə çatdırıb.",
+"b": [
+"Dövlət başçısı Mayamidə keçirilən “Enerji zənginliyi” sessiyasında ölkəmizin neft-qaz ixracından tutmuş bərpaolunan enerji və xarici investisiya layihələrinə qədər geniş fəaliyyətindən bəhs edib. Bu çıxış Azərbaycanın beynəlxalq enerji münasibətlərində çoxşaxəli rolunu nümayiş etdirir.",
+"Hazırda Azərbaycan 16 ölkəyə, o cümlədən İtaliya, Yunanıstan, Bolqarıstan və digər Avropa İttifaqı üzvlərinə təbii qaz ixrac edir. Cənub Qaz Dəhlizi vasitəsilə Xəzər dənizinin resursları Avropa bazarına çatdırılır ki, bu da bir çox ölkə üçün alternativ təchizat imkanı yaradır.",
+"Neft emalı sahəsində də mühüm göstəricilər mövcuddur. Ölkənin ümumi emal gücü 30 milyon tondur ki, bunun 7 milyon tonu Azərbaycanda, 23 milyon tonu isə xaricdəki müəssisələrin payına düşür. Gələcəkdə bu rəqəmin 40 milyon tona çatdırılması hədəflənir.",
+"SOCAR-ın xarici aktivləri müxtəlif bazarlarda satış imkanlarını genişləndirir. Qlobal münaqişələr fonunda emal sənayesinə vaxtında qoyulan sərmayələr Azərbaycan üçün yeni iqtisadi perspektivlər açır."
+]
+},
+"1f2cd70c1cea6b69": {
+"v": 2,
+"t": "Dövlət Sərhəd Xidmətinin mayoru vəfat edib",
+"s": "Dövlət Sərhəd Xidmətinin (DSX) zabiti, mayor Sahib Hüseynov dünyasını dəyişib.",
+"b": []
+},
+"2bb6aa262ec6ff01": {
+"v": 2,
+"t": "Green Card\" lotereyası üçün qeydiyyat tarixi açıqlandı",
+"s": "ABŞ federal məhkəməsi 2027-ci maliyyə ili üzrə \"Green Card\" qeydiyyatının dekabrın 31-dən gec olmayaraq başlanması barədə qərar verib.",
+"b": []
+},
+"e628e101b25c4e62": {
+"v": 2,
+"t": "KİV: Putin Donbası tam nəzarətə götürdükdən sonra danışıqlara başlaya bilər",
+"s": "Rusiya Prezidenti Vladimir Putinin 2027-ci ilin iyununa qədər Donbası tam ələ keçirməyi və bundan sonra Ukrayna ilə müharibəni dayandırmaq üçün müzakirələrə başlamağı planlaşdırdığı bildirilir.",
+"b": [
+"Məlumata görə, Moskva atəşkəs əldə etmək üçün bəzi şərtlərini, o cümlədən Ukrayna ordusunun sayına qoyulan məhdudiyyət tələbini yumşalda bilər. Lakin Rusiya tərəfi Ukraynanın NATO-ya üzv olmasına qəti şəkildə qarşı çıxır.",
+"Rusiya müharibədən sonra NATO üzvü olmayan ölkələrin hərbi qüvvələrinin Ukrayna ərazisində yerləşdirilməsinə də razılıq verə bilər.",
+"Putinin Donbasla bağlı nikbin proqnozlarının hərbi rəhbərliyin təqdim etdiyi hesabatlara əsaslandığı qeyd olunur. Lakin bu məlumatların cəbhədəki real vəziyyəti olduğundan daha müsbət əks etdirdiyi ehtimal edilir."
+]
+},
+"f35a74f9f07a871f": {
+"v": 2,
+"t": "Bakıda ərini baltalayan qadının məhkəməsi başlayıb",
+"s": "Paytaxtda həyat yoldaşına kəsici alətlə xəsarət yetirməkdə ittiham olunan İradə Hacıyevanın cinayət işi üzrə məhkəmə prosesinə start verilib.",
+"b": []
+},
+"adf4ed8c83028ce9": {
+"v": 2,
+"t": "ABŞ-nin ən varlı şəxslərinin sərvəti açıqlanıb",
+"s": "Son illər ABŞ iqtisadiyyatında toplanan böyük sərvətin əhali arasında qeyri-bərabər paylandığı məlum olub.",
+"b": []
+},
+"5b49ee2552ddfc82": {
+"v": 2,
+"t": "İlham Əliyev: TRIPP artıq beynəlxalq ticarət marşrutuna çevrilir",
+"s": "Prezident İlham Əliyev \"Tramp marşrutu\"nun (TRIPP) genişlənərək qlobal əhəmiyyətli ticarət yoluna çevrildiyini bəyan edib.",
+"b": [
+"Dövlət başçısı G20 çərçivəsində keçirilən imzalama mərasimində qeyd edib ki, bu layihə artıq beynəlxalq miqyas alıb. Bəyannaməni imzalayan tərəflər arasında Cənubi Qafqaz və Mərkəzi Asiyanın iki ölkəsi, Türkiyə və ABŞ yer alır.",
+"Prezidentin sözlərinə görə, bu marşrutun genişlənməsi regionlararası iqtisadi əlaqələrin güclənməsinə və ticarət dövriyyəsinin artmasına xidmət edir."
+]
+},
+"8f4f6881c8651c95": {
+"v": 2,
+"t": "Marko Rubio: TRIPP onilliklər ərzində nail olmaq istədiyimiz strateji hədəfdir",
+"s": "ABŞ dövlət katibi Marko Rubio \"Tramp Marşrutu\"nun (TRIPP) regionda sabitliyin qorunması və iqtisadi rifahın təmini baxımından əhəmiyyətini vurğulayıb.",
+"b": [
+"Rubio bildirib ki, Vaşinqton bu strateji məqsədə çatmaq üçün onilliklər boyu səy göstərib. Onun sözlərinə görə, layihə qonşu dövlətlər arasında təhlükəsizliyin təmin olunmasında mühüm rol oynayır.",
+"Dövlət katibi həmçinin qeyd edib ki, qarşılıqlı investisiyalar, ticarətin inkişafı və ümumi iqtisadi rifah regionda davamlı sülhün qurulması üçün möhkəm təməl yarada bilər."
 ]
 },
 "_meta": {
